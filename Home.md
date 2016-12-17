@@ -12,6 +12,7 @@ For the software team, there are a few things we can do to prepare ourselves for
 The detailed instructions from FIRST for installing the JDK and IDE can be found at: http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java. Detailed instructions for setting up the Github Desktop Client can be found at https://help.github.com/desktop/guides/getting-started/setting-up-github-desktop/.
 
 The following is a list of the software for 64 bit Windows users with links to the download pages (note this links may be updated for the kickoff):
+
 1. **JDK**: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 1. **Eclipse IDE:**  http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon2rc3                                                                                                                                                                                                                                                                     
 1. **FRC plug‐ins** for Eclipse http://first.wpi.edu/FRC/roborio/release/eclipse/
