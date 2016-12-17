@@ -30,6 +30,11 @@ This season’s drive team has not been chosen yet, but those desiring to be dri
 
 ## Build Team
 http://thinktank.wpi.edu/tag/2
+http://www.firstinspires.org/resource-library/frc/mechanical-resources
+
+###Safety
+http://thinktank.wpi.edu/article/14
+http://www.firstinspires.org/resource-library/frc/safety-manual
 
 ## Pneumatics Team
 Manual: http://www.firstinspires.org/resource-library/frc/pneumatics-manual
