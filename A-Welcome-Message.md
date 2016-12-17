@@ -28,6 +28,16 @@ The electrical team will be assembling the roboRIO, the motors, the sensors, the
 ## The Drive Team
 This season’s drive team has not been chosen yet, but those desiring to be drivers should be familiar with the drive station software: http://wpilib.screenstepslive.com/s/4485/m/24192. A good place to start is with the Driver Station software http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview.
 
+## Build Team
+http://thinktank.wpi.edu/tag/2
+
+## Pneumatics Team
+Manual: http://www.firstinspires.org/resource-library/frc/pneumatics-manual
+
+##CAD Team
+http://www.firstinspires.org/resource-library/frc/solidworks-for-kit-of-parts
+
+
 Have you bookmarked http://wpilib.screenstepslive.com/s/4485 yet?
 Our Team’s Github Site: https://github.com/FrcTeam4919
 
