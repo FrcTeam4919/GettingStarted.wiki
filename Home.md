@@ -23,7 +23,7 @@ Team 4919 uses Github (https://github.com/team4919) to manage the team’s code.
 If you are new to the source code management (SCM) concept, you may want also to view the short (1 minute) youtube video:  “What is the difference between Git and GitHub?” at https://www.youtube.com/watch?v=xKVlZ3wFVKA&list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD
 
 ## The Electrical Team
-The electrical team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. a good place to start is with the hardware overview: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144968-2015-frc-control-system-hardware-overview. At the start of the competition, the first task for the electrical team is to wire the system together following this guide: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144971-wiring-the-2015-frc-control-system.
+The electrical team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with the hardware overview: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144968-2015-frc-control-system-hardware-overview. At the start of the competition, the first task for the electrical team is to wire the system together following this guide: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144971-wiring-the-2015-frc-control-system.
 
 ## The Drive Team
 This season’s drive team has not been chosen yet, but those desiring to be drivers should be familiar with the drive station software: http://wpilib.screenstepslive.com/s/4485/m/24192. A good place to start is with the Driver Station software http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview.
