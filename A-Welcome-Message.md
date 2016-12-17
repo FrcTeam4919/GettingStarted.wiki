@@ -42,12 +42,8 @@ Manual: http://www.firstinspires.org/resource-library/frc/pneumatics-manual
 ##CAD Team
 http://www.firstinspires.org/resource-library/frc/solidworks-for-kit-of-parts
 
-
-Have you bookmarked http://wpilib.screenstepslive.com/s/4485 yet?
-Our Team’s Github Site: https://github.com/FrcTeam4919
-
 ## Additional Learning Resources
-### GitHub & Git Foundations • Training: 
+### GitHub & Git Foundations Training:  
 https://www.youtube.com/watch?v=FyfwLX4HAxM&list=PLg7s6cbtAD15G8lNyoaYDuKZSKyJrgwB-
 
 ### Robotics Videos
