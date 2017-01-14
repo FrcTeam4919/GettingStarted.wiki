@@ -19,7 +19,7 @@ The following is a list of the software for 64 bit Windows users with links to t
 1. **FRC plug‐ins** for Eclipse http://first.wpi.edu/FRC/roborio/release/eclipse/
 1. **Github** desktop client: https://desktop.github.com
 
-Team 4919 uses Github (https://github.com/team4919) to manage the team’s code. Using github  enables multiple developers to contribute, ensures the latest version of our code is available to our team, and meets the FIRST spirit of sharing with other teams. To sign up at https://github.com/, you will need to enter your e-mail address, create a username, and create a password. After creating your account, you should take a few minutes to complete the Github tutorial (https://guides.github.com/activities/hello-world/) to be familiar with Github. 
+Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. Using github  enables multiple developers to contribute, ensures the latest version of our code is available to our team, and meets the FIRST spirit of sharing with other teams. To sign up at https://github.com/, you will need to enter your e-mail address, create a username, and create a password. After creating your account, you should take a few minutes to complete the Github tutorial (https://guides.github.com/activities/hello-world/) to be familiar with Github. 
 
 If you are new to the source code management (SCM) concept, you may want also to view the short (1 minute) youtube video:  “What is the difference between Git and GitHub?” at https://www.youtube.com/watch?v=xKVlZ3wFVKA&list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD
 
