@@ -23,14 +23,12 @@ Team 4919 uses Github (https://github.com/team4919) to manage the team’s code.
 If you are new to the source code management (SCM) concept, you may want also to view the short (1 minute) youtube video:  “What is the difference between Git and GitHub?” at https://www.youtube.com/watch?v=xKVlZ3wFVKA&list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD
 
 The software team should watch the following vides on Robot Builder and Command-based robots (multi-part video series, watch in order):
-
-http://www.youtube.com/watch?v=k7PaYcjDEDc
-http://www.youtube.com/watch?v=1WLk1_Ye_U8
-http://www.youtube.com/watch?v=NU2Ok169km4
-http://www.youtube.com/watch?v=voleDDtwcfk
-http://www.youtube.com/watch?v=NquObtM1bXg
-http://www.youtube.com/watch?v=Y1GGCM2Re5Y
-
+* http://www.youtube.com/watch?v=k7PaYcjDEDc
+* http://www.youtube.com/watch?v=1WLk1_Ye_U8
+* http://www.youtube.com/watch?v=NU2Ok169km4
+* http://www.youtube.com/watch?v=voleDDtwcfk
+* http://www.youtube.com/watch?v=NquObtM1bXg
+* http://www.youtube.com/watch?v=Y1GGCM2Re5Y
 
 ## The Electrical Team
 The electrical team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with the hardware overview: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144968-2015-frc-control-system-hardware-overview. At the start of the competition, the first task for the electrical team is to wire the system together following this guide: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144971-wiring-the-2015-frc-control-system.
