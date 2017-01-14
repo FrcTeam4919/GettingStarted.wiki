@@ -14,7 +14,8 @@ The detailed instructions from FIRST for installing the JDK and IDE can be found
 The following is a list of the software for 64 bit Windows users with links to the download pages (note this links may be updated for the kickoff):
 
 1. **JDK**: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-1. **Eclipse IDE:**  http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon2rc3                                                                                                                                                                                                                                                                     
+1. **Eclipse IDE:**  http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon2rc3
+1. Configure Eclipse: Add JDK, save automatically before build, and automatically update.                                                                                                                                                                                                                                                           
 1. **FRC plug‐ins** for Eclipse http://first.wpi.edu/FRC/roborio/release/eclipse/
 1. **Github** desktop client: https://desktop.github.com
 
