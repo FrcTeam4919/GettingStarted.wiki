@@ -22,4 +22,10 @@ The plan for software work at the competition will need to be coordinated all te
 * edit the subsystem code to add the functions calls necessary to match the commands
 * edit the command code to add the corresponding subsystem function calls
 
-#
+# Future capability development
+(in no particular order)
+* Vision processing 
+* driver station console with Leonardo
+* learn/practice PID
+* Learn/practice Smart Dashboard
+* 
