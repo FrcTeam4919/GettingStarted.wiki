@@ -12,9 +12,23 @@ Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s co
 
 The software team should watch the following vides on Robot Builder and Command-based robots (multi-part video series, watch in order):
 
-http://www.youtube.com/watch?v=k7PaYcjDEDc
-http://www.youtube.com/watch?v=1WLk1_Ye_U8
-http://www.youtube.com/watch?v=NU2Ok169km4
-http://www.youtube.com/watch?v=voleDDtwcfk
-http://www.youtube.com/watch?v=NquObtM1bXg
-http://www.youtube.com/watch?v=Y1GGCM2Re5Y
+* http://www.youtube.com/watch?v=k7PaYcjDEDc
+* http://www.youtube.com/watch?v=1WLk1_Ye_U8
+* http://www.youtube.com/watch?v=NU2Ok169km4
+* http://www.youtube.com/watch?v=voleDDtwcfk
+* http://www.youtube.com/watch?v=NquObtM1bXg
+* http://www.youtube.com/watch?v=Y1GGCM2Re5Y
+
+# Your First Robot Program
+You will create a Robot which has a left motor and a right motor to move. The Robot has a ball throwing mechanism with a single motor. The ball motor should be fully off until the operator triggers it to be fully on. The ball motor will be fully on only while the operator is triggering it. The operator needs to use a single joystick to move the robot. Arcade driving has been chosen to be used. The operator needs to move the elevator up and down.
+
+* What subsystems need to be created?
+* What Operator Interface elements are needed?
+
+You have two Jaguar Motor Controllers, one Victor motor controller, and one Spike relay.
+
+# Later (TBD)
+* needs to move 5 feet forward in autonomous
+* Relay or second motor
+* Fork FRCTeam4919 Robot and add a feature
+* It has an elevator mechanism with a single motor to go up and to go down. At the top of the elevator is a "top" switch, and at the bottom of the elevator is a "Bottom" switch. The "Top" switch is on when the elevator is fully at the top and the "Bottom" switch is on when the elevator is fully at the bottom. The elevator motor needs to stop when the elevator is fully at the or at the bottom.
