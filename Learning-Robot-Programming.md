@@ -31,15 +31,14 @@ Your Robot has a left motor and a right motor to move. The Robot has a ball thro
 You have two Jaguar Motor Controllers, one Victor motor controller, and one Spike relay.
 
 Steps:
-1 Create a GitHub repository in Github client. Make sure to select Java type so GitHub adds a .gitignore for Java files. Make note of the repository local directory.
-1 Start Eclipse and run RobotBuilder. Make sure the Eclipse Workspace directory (click MyRobot) is set to the GitHub directory. Also don't forget to enter the team number.
-1 Create Subsystems, Commands, and Operator Interfaces in Robot Builder. Name and configure the elements you placed. When you are done. save the file and export to Java. It is a good practice to close RobotBuilder so you don't get out of sync with your code.
-1 Import the project into eclipse. File->Import->General->Existing Project. Select the folder you set up for the GitHub.
-1 Add the Code to the Subsystems and the Commands
-1 Deploy to the Robot, Check network or use usb connection. 
-1 Start the Driver Station software and when safe to do so, enable the Robot 
-1 Verify the Operator Interface, subsystem and commands work as expected.
-
+1. Create a GitHub repository in Github client. Make sure to select Java type so GitHub adds a .gitignore for Java files. Make note of the repository local directory.
+1. Start Eclipse and run RobotBuilder. Make sure the Eclipse Workspace directory (click MyRobot) is set to the GitHub directory. Also don't forget to enter the team number.
+1. Create Subsystems, Commands, and Operator Interfaces in Robot Builder. Name and configure the elements you placed. When you are done. save the file and export to Java. It is a good practice to close RobotBuilder so you don't get out of sync with your code.
+1. Import the project into eclipse. File->Import->General->Existing Project. Select the folder you set up for the GitHub.
+1. Add the Code to the Subsystems and the Commands
+1. Deploy to the Robot, Check network or use usb connection. 
+1. Start the Driver Station software and when safe to do so, enable the Robot 
+1. Verify the Operator Interface, subsystem and commands work as expected.
 
 When the robot design is settled enough, start mapping the robot's systems to software subsystems (nouns) and the robot's functions (verbs) to commands.
 Map the commands to Joystick buttons
