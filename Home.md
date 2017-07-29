@@ -39,7 +39,7 @@ This season’s drive team has not been chosen yet, but those desiring to be dri
 
 ## Build Team
 
-###Safety
+### Safety
 * 2017 Steamworks 1st Place Safety Animation Video: https://www.youtube.com/watch?v=b9RIY8rCsSE
 * http://thinktank.wpi.edu/article/14
 * http://www.firstinspires.org/resource-library/frc/safety-manual
@@ -50,7 +50,7 @@ This season’s drive team has not been chosen yet, but those desiring to be dri
 ## Pneumatics Team
 Manual: http://www.firstinspires.org/resource-library/frc/pneumatics-manual
 
-##CAD Team
+## CAD Team
 http://www.firstinspires.org/resource-library/frc/solidworks-for-kit-of-parts
 
 ## Additional Learning Resources
