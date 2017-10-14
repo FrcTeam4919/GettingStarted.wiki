@@ -35,7 +35,7 @@ The software team should watch the following vides on Robot Builder and Command-
 The electrical team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with the hardware overview: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144968-2015-frc-control-system-hardware-overview. At the start of the competition, the first task for the electrical team is to wire the system together following this guide: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144971-wiring-the-2015-frc-control-system.
 
 ## The Drive Team
-This season’s drive team has not been chosen yet, but those desiring to be drivers should be familiar with the drive station software: http://wpilib.screenstepslive.com/s/4485/m/24192. A good place to start is with the Driver Station software http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview.
+Those desiring to be drivers should be familiar with the drive station software: http://wpilib.screenstepslive.com/s/4485/m/24192. A good place to start is with the Driver Station software http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview.
 
 ## Build Team
 
@@ -47,6 +47,10 @@ This season’s drive team has not been chosen yet, but those desiring to be dri
 * http://thinktank.wpi.edu/tag/2
 * http://www.firstinspires.org/resource-library/frc/mechanical-resources
 * Machine Shop Safety PDF Library from Harvard: https://www.ehs.harvard.edu/programs/machine-shop-safety
+
+### Robot Drive Design
+* http://link.vex.com/vexpro/jvn-design-calculator
+* https://www.vexrobotics.com/vexpro/examples-guides
 
 ## Pneumatics Team
 Manual: http://www.firstinspires.org/resource-library/frc/pneumatics-manual
