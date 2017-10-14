@@ -46,6 +46,7 @@ This season’s drive team has not been chosen yet, but those desiring to be dri
 
 * http://thinktank.wpi.edu/tag/2
 * http://www.firstinspires.org/resource-library/frc/mechanical-resources
+* Machine Shop Safety PDF Library from Harvard: https://www.ehs.harvard.edu/programs/machine-shop-safety
 
 ## Pneumatics Team
 Manual: http://www.firstinspires.org/resource-library/frc/pneumatics-manual
