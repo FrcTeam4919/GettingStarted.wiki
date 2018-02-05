@@ -34,6 +34,8 @@ The software team should watch the following vides on Robot Builder and Command-
 ## The Electrical Team
 The electrical team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with the hardware overview: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144968-2015-frc-control-system-hardware-overview. At the start of the competition, the first task for the electrical team is to wire the system together following this guide: http://wpilib.screenstepslive.com/s/13670/m/24166/l/144971-wiring-the-2015-frc-control-system.
 
+Link to nifty connectors received in the 2014 KOP : [3M](http://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)
+
 ## The Drive Team
 Those desiring to be drivers should be familiar with the drive station software: http://wpilib.screenstepslive.com/s/4485/m/24192. A good place to start is with the Driver Station software http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview.
 
