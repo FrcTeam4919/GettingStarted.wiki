@@ -7,12 +7,12 @@ For all team members involved in the  build, you should bookmark this page: http
 The “brains” of the robot is the roboRIO developed by National Instruments (NI). Those new to FIRST should checkout out this video from NI intruducing the features of the roboRIO: https://www.youtube.com/watch?v=8j4GSG-iNUU
 
 ## The Software Team
-For the software team, there are a few things we can do to prepare ourselves for the competition. To get started programming the robot, you will need to do the following
-1. download and install the robot development environment
+The team has two netbooks and two laptops for the team to use, but it is preferable for you to use your own personal computer. For the software team, there are a few things we can do to prepare ourselves for the competition. To get started programming the robot, you will need to do the following:
+1. download and install the robot development environment 
+* The detailed instructions from FIRST for installing the JDK and IDE can be found at: http://wpilib.screenstepslive.com/s/4485. Detailed
 1. download and install the github desktop source code management (SCM) client. 
-The team has two netbooks and two laptops for the team to use, but it is preferable for you to use your own personal computer. 
+The instructions for setting up the Github Desktop Client can be found at https://help.github.com/desktop/guides/getting-started/setting-up-github-desktop/.
 
-The detailed instructions from FIRST for installing the JDK and IDE can be found at: http://wpilib.screenstepslive.com/s/4485. Detailed instructions for setting up the Github Desktop Client can be found at https://help.github.com/desktop/guides/getting-started/setting-up-github-desktop/.
 
 Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. Using github  enables multiple developers to contribute, ensures the latest version of our code is available to our team, and meets the FIRST spirit of sharing with other teams. To sign up at https://github.com/, you will need to enter your e-mail address, create a username, and create a password. After creating your account, you should take a few minutes to complete the Github tutorial (https://guides.github.com/activities/hello-world/) to be familiar with Github. 
 
