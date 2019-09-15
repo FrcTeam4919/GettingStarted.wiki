@@ -1,8 +1,5 @@
 # The Robot Development Environment
-To get started programming the robot, you will need a computer with:
-* Oracle Java Development Kit
-* Eclipse for Java Developers with the FRC plug‐ins for Eclipse (http://first.wpi.edu/FRC/roborio/release/eclipse/). 
-The detailed instructions from FIRST for for setting up the development environment can be found at: http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java. 
+To get started programming the robot, you will need to follow the detailed instructions from FIRST for for setting up the development environment can be found at: http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java. 
 
 Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. You should sign up up for a Github account and install the  Github Desktop Client.
 * Account: https://github.com/, you will need to enter your e-mail address, create a username, and create a password. 
@@ -27,7 +24,7 @@ Your Robot has a left motor and a right motor to move. The Robot has a ball thro
 * What Commands do you need?
 * What Operator Interface elements are needed?
 
-##
+## Hardware
 You have two Jaguar Motor Controllers, one Victor motor controller, and one Spike relay.
 
 Steps:
