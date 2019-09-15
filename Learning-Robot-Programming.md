@@ -29,7 +29,7 @@ You have two Jaguar Motor Controllers, one Victor motor controller, and one Spik
 
 Steps:
 1. Create a GitHub repository in Github client. Make sure to select Java type so GitHub adds a .gitignore for Java files. Make note of the repository local directory.
-1. Start Eclipse and run RobotBuilder. Make sure the Eclipse Workspace directory (click MyRobot) is set to the GitHub directory. Also don't forget to enter the team number.
+1. Start the editor and run RobotBuilder. Make sure the Workspace directory (click MyRobot) is set to the GitHub directory. Also don't forget to enter the team number.
 1. Create Subsystems, Commands, and Operator Interfaces in Robot Builder. Name and configure the elements you placed. When you are done. save the file and export to Java. It is a good practice to close RobotBuilder so you don't get out of sync with your code.
 1. Import the project into eclipse. File->Import->General->Existing Project. Select the folder you set up for the GitHub.
 1. Add the Code to the Subsystems and the Commands
