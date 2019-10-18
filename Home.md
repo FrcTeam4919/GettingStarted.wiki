@@ -26,7 +26,7 @@ The software team should watch the following vides on Robot Builder and Command-
 
 ## The Control Systems Team
 The electrical team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with the hardware overview: The FRC control system hardware overview at http://wpilib.screenstepslive.com/s/4485. At the start of the competition, the first task for the electrical team is to wire the system together following this guide: https://wpilib.screenstepslive.com/s/currentCS/m/cs_hardware/l/144971-wiring-the-frc-control-system.
-Team 4949 Control Systems Overview](https://github.com/FrcTeam4919/GettingStarted/blob/master/FRC%20Control%20System%20Introduction.pdf)
+[Team 4949 Control Systems Overview](https://github.com/FrcTeam4919/GettingStarted/blob/master/FRC%20Control%20System%20Introduction.pdf)
 
 Link to nifty connectors received in the 2014 KOP : [3M](http://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)
 
