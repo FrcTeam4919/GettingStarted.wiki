@@ -4,4 +4,8 @@
 * [Discussion on Arduino Forum with Jaguar Controller](https://forum.arduino.cc/index.php?topic=391555.0)
 * [Arduino Leonardo page](https://store.arduino.cc/usa/leonardo)
 
+Features:
+* Use computer keyboard input or potentiometer & buttons to control 
+* If buttons, then include Stop Button, forward/reverse
+
 We have a Arduino Leonardo++ from 16Hz [KOP Flyer](https://www.firstinspires.org/sites/default/files/uploads/resource_library/frc/game-and-season-info/kit-of-parts/2016/2016-16hertz-flyer.pdf)
