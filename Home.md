@@ -36,12 +36,10 @@ Those desiring to be drivers should be familiar with the drive station software:
 
 ### Safety
 * 2017 Steamworks 1st Place Safety Animation Video: https://www.youtube.com/watch?v=b9RIY8rCsSE
-* http://thinktank.wpi.edu/article/14
 * http://www.firstinspires.org/resource-library/frc/safety-manual
 * Machine Shop Safety PDF Library from Harvard: https://www.ehs.harvard.edu/programs/machine-shop-safety
 
 ### Mechanical Resources (Drive Train)
-* http://thinktank.wpi.edu/tag/2
 * http://www.firstinspires.org/resource-library/frc/mechanical-resources
 * http://link.vex.com/vexpro/jvn-design-calculator
 * https://www.vexrobotics.com/vexpro/examples-guides
