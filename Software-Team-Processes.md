@@ -24,9 +24,9 @@ The software team need to have a strategy and plan for last minute updates and m
 The plan for software work at the competition will need to be coordinated all teammates be wanting access to the robot for driving practice, and for modifying the mechanical, electrical, and pneumatic components.
 
 # Future capability development
-(in no particular order)
-* Vision processing 
-* driver station console with Leonardo
-* learn/practice PID
-* Learn/practice Smart Dashboard
+(in no priority order)
 * Operator Console with MSP430
+* Learn/practice PID with elevator mechanism 
+* Vision processing 
+* Prototype motor controller with Leonardo
+* Learn/practice Smart Dashboard
