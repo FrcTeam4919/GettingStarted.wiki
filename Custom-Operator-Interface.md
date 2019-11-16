@@ -27,6 +27,7 @@ To Do for next meeting:
 ** https://firstfrc.blob.core.windows.net/frc2019/Manual/2019FRCGameSeasonManual.pdf
 * Finalize requirements
 * Spend time in TinkerCad trying multiple layouts _at scale_, measure the Lenovo, the joysticks and buttons
+
 ** How much of the 5 feet will we use and what will we use it for?
 * Consider more layout options for buttons
 * Consider also momentary toggle switches [on-off-on](https://www.digikey.com/product-detail/en/nkk-switches/M2018Q4S1W01/M2018Q4S1W01-ND/1049676) could be used in place of the button pairs
