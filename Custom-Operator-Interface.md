@@ -17,9 +17,9 @@
 * Ethernet pigtail
 * Joystick of gamepad
 * Last years settings
-** 12 buttons last year
-** 4 for the driver, 8 for co-driver
-** Includes buttons for shifter
+* 12 buttons last year
+* 4 for the driver, 8 for co-driver
+* Includes buttons for shifter
 
 
 To Do for next meeting:
