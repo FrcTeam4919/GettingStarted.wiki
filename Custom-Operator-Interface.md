@@ -27,6 +27,9 @@ To Do for next meeting:
 * https://firstfrc.blob.core.windows.net/frc2019/Manual/2019FRCGameSeasonManual.pdf
 * Finalize requirements
 * Spend time in TinkerCad trying multiple layouts _at scale_, measure the Lenovo, the joysticks and buttons
+* Lenovo = 14 15/16" by 10 3/4"
+* Joystick = 8 1/4" by 8 1/4" and 6 1/2" by 6 1/2"
+* Buttons = 5/8 " by 5/8"
 * How much of the 5 feet will we use and what will we use it for?
 * Consider more layout options for buttons
 * Consider also momentary toggle switches [on-off-on](https://www.digikey.com/product-detail/en/nkk-switches/M2018Q4S1W01/M2018Q4S1W01-ND/1049676) could be used in place of the button pairs
