@@ -8,13 +8,13 @@
 # Requirements Notes from November 9th
 * Size limit, type -R98 60” by 14”
 * Transportable
-** Decide what transportable means
+* Decide what transportable means
 * Space for computer, charger, wires, joysticks
 * Need better computer - use Lenovo
-** Camera connection on screen
-** Connections 2 usb
-** Charger
-** Ethernet pigtail
+* Camera connection on screen
+* Connections 2 usb
+* Charger
+* Ethernet pigtail
 * Joystick of gamepad
 * Last years settings
 ** 12 buttons last year
@@ -24,11 +24,10 @@
 
 To Do for next meeting:
 * Review destination deep space rules and game manual section 10.10 R95-R100
-** https://firstfrc.blob.core.windows.net/frc2019/Manual/2019FRCGameSeasonManual.pdf
+* https://firstfrc.blob.core.windows.net/frc2019/Manual/2019FRCGameSeasonManual.pdf
 * Finalize requirements
 * Spend time in TinkerCad trying multiple layouts _at scale_, measure the Lenovo, the joysticks and buttons
-
-** How much of the 5 feet will we use and what will we use it for?
+* How much of the 5 feet will we use and what will we use it for?
 * Consider more layout options for buttons
 * Consider also momentary toggle switches [on-off-on](https://www.digikey.com/product-detail/en/nkk-switches/M2018Q4S1W01/M2018Q4S1W01-ND/1049676) could be used in place of the button pairs
 * Consider adding Analog inputs:[Linear Slide Potentiometer](https://www.digikey.com/product-detail/en/bourns-inc/PTA2043-2015DPB103/PTA2043-2015DPB103-ND/3781179) or [Rotary Potentiometer](https://www.digikey.com/product-detail/en/bourns-inc/PDB181-E420K-103B/PDB181-E420K-103B-ND/3780676)
