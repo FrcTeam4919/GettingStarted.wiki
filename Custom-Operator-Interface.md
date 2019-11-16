@@ -5,7 +5,27 @@
 
 ![](https://frcteam4919.github.io/2019/Example%20Driver%20Station.png)
 
+# Requirements Notes from November 9th
+* Size limit, type -R98 60” by 14”
+* Transportable
+** Decide what transportable means
+* Space for computer, charger, wires, joysticks
+* Need better computer - use Lenovo
+** Camera connection on screen
+** Connections 2 usb
+** Charger
+** Ethernet pigtail
+* Joystick of gamepad
+* Last years settings
+** 12 buttons last year
+** 4 for the driver, 8 for co-driver
+** Includes buttons for shifter
+
+
 To Do for next meeting:
+* Review destination deep space rules and game manual section 10.10 R95-R100
+** https://firstfrc.blob.core.windows.net/frc2019/Manual/2019FRCGameSeasonManual.pdf
+* Finalize requirements
 * Spend time in TinkerCad trying multiple layouts _at scale_, measure the Lenovo, the joysticks and buttons
 ** How much of the 5 feet will we use and what will we use it for?
 * Consider more layout options for buttons
