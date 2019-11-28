@@ -18,7 +18,8 @@ Next each of the H, M, and L bins are taken individually and items are assigned 
 
 # List from 2015
 
-| Initial Rank | Sub Rank | Sub Priority| Part #| Part | First Credits | Max Qty Per Team: | Quantity Desired | Credits per IteM | Cumulative Credit | # in Stock | Notes |
+| Initial Rank | Sub Rank | Sub Priority | Part # | Part | First Credits | Max Qty Per Team: | Quantity Desired | Credits per Item | Cumulative Credit | # in Stock | Notes |
+| --- | --- | ---| ---| --- | --- | --- | --- | --- | --- | --- | --- |
 
 
 | H| A| 1| fc15-118| Black Jaguar (fc15-118)| 50| 4| 2| 100| 100| 311| Motor Controller| 
