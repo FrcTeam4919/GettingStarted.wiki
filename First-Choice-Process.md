@@ -17,7 +17,7 @@ One way to deal with ranking a large list of items is to break it down into smal
 Next each of the H, M, and L bins are taken individually and items are assigned rankings of A, B and C, with A being ranked higher than B and B higher than C.  Also during the A, B, C ranking, an attempt is made to keep the number of items in each A, B, & C bins equal and to no more than 5 items. Finally, the items in each of the A, B, and C bins are numerically ranked 1 to 5 with 1 being highest in priority. 
 
 # List from 2015
-| Initial Rank | Sub Rank | Sub Priority| Part #| Part| First Credits| Max Qty Per Team:| Quantity Desired| Credits per Ite| M| Cumulative Credit| # in Stock| Notes| 
+| Initial Rank | Sub Rank | Sub Priority| Part #| Part | First Credits | Max Qty Per Team: | Quantity Desired | Credits per IteM | Cumulative Credit | # in Stock | Notes |
 | H| A| 1| fc15-118| Black Jaguar (fc15-118)| 50| 4| 2| 100| 100| 311| Motor Controller| 
 | H| A| 2| fc15-019| Victor 888 (fc15-019)| 50| 4| 2| 100| 200| 8388| Motor Controller| 
 | H| A| 3| fc15-112| Spike (fc15-112)| 20| | 2| 40| 240| 796| "Spike is a 20 Amp|  H-Bridge Relay Module"| 
