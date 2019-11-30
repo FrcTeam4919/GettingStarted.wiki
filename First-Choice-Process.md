@@ -14,11 +14,11 @@ The “wish list” of is created in a spreadsheet by tracking the part number, 
 
 One way to deal with ranking a large list of items is to break it down into smaller chunks. This was done by ranking the items in three rounds. Initially, items are categorized into three bins: the items we would really like to get from First Choice are put in bin “H”, useful items we'd also like to have are put in bin “M”, and items that we could use if we got them are placed in bin “L”.
 
-Next each of the H, M, and L bins are taken individually and items are assigned rankings of A, B and C, with A being ranked higher than B and B higher than C.  Also during the A, B, C ranking, an attempt is made to keep the number of items in each A, B, & C bins equal and to no more than 5 items. Finally, the items in each of the A, B, and C bins are numerically ranked 1 to 5 with 1 being highest in priority. 
+Next each of the H, M, and L bins are taken individually and items within are assigned sub-rankings of A, B and C, with A being ranked higher than B and B higher than C.  Also during the A, B, C ranking, an attempt is made to keep the number of items in each A, B, & C bins equal and to no more than 5 items. Finally, the items in each of the A, B, and C bins are numerically ranked 1 to 5 with 1 being highest in priority. Sorting the list by Initial Rank, Sub-rank, and Priority (which can be done in Excel) will produce a fully prioritized list.
 
 # List from 2015
 
-| Initial Rank | Sub Rank | Sub Priority | Part # | Part | First Credits | Max Qty Per Team: | Quantity Desired | Credits per Item | Cumulative Credit | # in Stock | Notes |
+| Initial Rank | Sub Rank | Priority | Part # | Part | First Credits | Max Qty Per Team: | Quantity Desired | Credits per Item | Cumulative Credit | # in Stock | Notes |
 | --- | --- | ---| ---| --- | --- | --- | --- | --- | --- | --- | --- |
 | H | A | 1 | fc15-118 | Black Jaguar (fc15-118) | 50 | 4 | 2 | 100 | 100 | 311 | Motor Controller | 
 | H | A | 2 | fc15-019 | Victor 888 (fc15-019) | 50 | 4 | 2 | 100 | 200 | 8388 | Motor Controller | 
