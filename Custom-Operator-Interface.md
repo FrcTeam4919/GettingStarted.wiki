@@ -30,7 +30,8 @@ To Do for next meeting:
 * Lenovo = 14 15/16" by 10 3/4"
 * Joystick = 8 1/4" by 8 1/4" and 6 1/2" by 6 1/2"
 * Buttons = 1.1" (diameter)
-* Buttons = 
+* Buttons = https://www.digikey.com/products/en?keywords=COM-09339
+0936-0941
 
 * How much of the 5 feet will we use and what will we use it for?
 * Consider more layout options for buttons
