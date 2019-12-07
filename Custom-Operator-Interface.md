@@ -22,7 +22,7 @@
 * Includes buttons for shifter
 
 
-To Do for next meeting:
+
 * Review destination deep space rules and game manual section 10.10 R95-R100
 * https://firstfrc.blob.core.windows.net/frc2019/Manual/2019FRCGameSeasonManual.pdf
 * Finalize requirements
