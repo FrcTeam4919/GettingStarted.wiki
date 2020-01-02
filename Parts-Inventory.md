@@ -46,7 +46,7 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 
 
 ## Previous orders
-| fc14-090 | CIM Motor ( | fc14-090) | 30 | Quantity | 60 | 2 | 014 | 1 |
+| fc14-090 | CIM Motor  | fc14-090 | 30 | Quantity | 60 | 2 | 014 | 1 |
 
 | fc14-021 | 1 |2V Battery ( | fc14-021) | 55 | 1 | | 55 | 2 | 014 | 1 |
 | fc14-070 | PG27 GearMotor ( | fc14-070) | 1 |5 | 2 | | 30 | 2 |014 | 1 |
