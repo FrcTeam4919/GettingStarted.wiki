@@ -225,6 +225,7 @@ W2SSS)" |  |  | 2 |0 | 2 | | 2 | | 40 | 2 |020 | 1 |
 2235a" | "AndyMark Snow Blower Motor with Hex Output
 (am-2235a)" |  | 2 |0 | 0 | 1 | | 0 | 2 |020 | 1 |
  | fc-MI-7104 | Lead Screw (MTSBRK12) |  | 50 | 1 | | 1 | | 50 | 2 |020 | 1 | | 
+
 ## cRIO Parts
 | Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight | List Price | How Acquired |
 | -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
