@@ -1,5 +1,6 @@
 # The Robot Development Environment
-To get started programming the robot, you will need to follow the detailed instructions from FIRST for for setting up the development environment can be found at: http://wpilib.screenstepslive.com/s/4485/m/13809/l/145002-installing-eclipse-c-java. 
+To get started programming the robot, you will need to follow the detailed instructions from FIRST for for setting up the development environment can be found at: 
+https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html
 
 Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. You should sign up up for a Github account and install the  Github Desktop Client.
 * Account: https://github.com/, you will need to enter your e-mail address, create a username, and create a password. 
