@@ -47,3 +47,7 @@ Map the commands to Joystick buttons
 * Relay or second motor
 * Fork FRCTeam4919 Robot and add a feature
 * It has an elevator mechanism with a single motor to go up and to go down. At the top of the elevator is a "top" switch, and at the bottom of the elevator is a "Bottom" switch. The "Top" switch is on when the elevator is fully at the top and the "Bottom" switch is on when the elevator is fully at the bottom. The elevator motor needs to stop when the elevator is fully at the or at the bottom. The operator needs to move the elevator up and down.
+
+# Additional Resources
+* Old FRC documentation at screenstepslive:
+http://wpilib.screenstepslive.com/s/currentCS/m/kop
