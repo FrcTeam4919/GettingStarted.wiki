@@ -40,13 +40,7 @@
 * Consider also momentary toggle switches [on-off-on](https://www.digikey.com/product-detail/en/nkk-switches/M2018Q4S1W01/M2018Q4S1W01-ND/1049676) could be used in place of the button pairs
 * Consider adding Analog inputs:[Linear Slide Potentiometer](https://www.digikey.com/product-detail/en/bourns-inc/PTA2043-2015DPB103/PTA2043-2015DPB103-ND/3781179) or [Rotary Potentiometer](https://www.digikey.com/product-detail/en/bourns-inc/PDB181-E420K-103B/PDB181-E420K-103B-ND/3780676)
 
-
-******FrankenBot
-* Connect PWM and Power on motor controllers
-* Attach wood with RoboRio underneath like the other piece of wood
-
-
-******Operator Console
+******Operator Console ToDo
 * Manufacture the uprights for button board
 * Manufacture the rails
 * Manufacture hand holds
@@ -64,13 +58,3 @@
 * Use PWM wires solder one end to button and other to crimp
 * Connect Common terminals
 
-
-****Competition Bot
-* Gather required components: RoboRio, radio, switch, PDP, VRM,  Signal
-light, 4 motor controllers (drive), Game elements (Motor Controllers),
-* Pneumatics.
-* Gather mounting hardware (nuts and bolts)
-* Create Wiring digram for signals
-* Small screws to attach gyro to RoboRio (research size (MXP port), may
-need to buy)
-* What is weight and cost of control system components?
