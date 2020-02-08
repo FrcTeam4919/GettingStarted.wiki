@@ -1,6 +1,7 @@
 # Resources:
 * [Ti Wiki for Launchpad Operator Interface for FRC](http://webcache.googleusercontent.com/search?q=cache:19oRRrrBjnIJ:processors.wiki.ti.com/index.php/MSP430_LaunchPad_Operator_Interface_for_FIRST_Robotics_Competition+&cd=1&hl=en&ct=clnk&gl=us)
 * [Launchpad Board Documentation](https://www.ti.com/store/ti/en/p/product/?p=MSP-EXP430F5529LP)
+* After installing the FRC Update you can find the Gamepad Tool by default in the following location: C:\Program Files(x86)\Frc Gamepad Tool\Gamepad tool.exe.
 * [Product Downloads](http://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSP-EXP430F5529LP/latest/index_FDS.html)
 
 * [Tinkercad](https://www.tinkercad.com/things/jyzpRX6aJxQ/edit)
