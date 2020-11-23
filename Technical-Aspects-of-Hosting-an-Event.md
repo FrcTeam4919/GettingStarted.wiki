@@ -1,7 +1,7 @@
-# FIELD MANAGEMENT SYSTEM (FMS)
+# Field Management System (FMS)
 At FRC Sponsored events there is a significant amount of technical effort behind the scenes that makes the event work. This behind the scenes work actually begins at the start of the season with the software we get to program our Driver Stations and RoboRio. That code contains the ability to operate in the field environment present at the events in addition to the safety and game features.
 
-What makes the technical piece possible at the event is called the FIELD MANAGEMENT SYSTEM (FMS). The FMS is the electronics core responsible for controlling the FIRST Robotics Competition (FRC) playing field.
+What makes the technical piece possible at the event is called the Field Management System (FMS). The FMS is the electronics core responsible for controlling the FIRST Robotics Competition (FRC) playing field.
 
 The documentation for the FMS is [here.](https://wpilib.screenstepslive.com/s/fms) The best place to start is the overview of the FMS is in [this white paper.](https://wpilib.screenstepslive.com/s/fms/m/whitepaper/l/608744-fms-whitepaper). There is good information in here and it is a necessary read to understand the technical aspects of emulating the field environment. There are some key aspects of the FMS:
 
