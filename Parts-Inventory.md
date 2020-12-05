@@ -12,11 +12,11 @@ This page is for tracking the location of important parts.
 |5-port switch|1|
 | PCM|3|2 |
 | VRM|1|1 |
-| Motor Controller- Talon SR | 6 |
-| Motor Controller- Spark  | 4 |
-| Motor Controller- Victor SP | 5 |4 |
+| Motor Controller- Talon SR | 6 | | | |6|
+| Motor Controller- Spark  | 4 |3| | |1|
+| Motor Controller- Victor SP | 5 |4 | | |1|
 | Motor Controller- Talon SRX | 4 |
-| Motor Controller- Victor SPX | 2 |
+| Motor Controller- Victor SPX | 4 |2|
 | Spike Controller | 4 |
 | RSL |7|1|1| |5|
 | Lime Light |1| | | |1|
