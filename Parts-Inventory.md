@@ -12,6 +12,7 @@ This page is for tracking the location of important parts.
 |5-port switch|1|
 | PCM|3|2 |
 | VRM|1|1 |
+|Power Switch|6|1|1| |4|
 | Motor Controller- Talon SR | 6 | | | |6|
 | Motor Controller- Spark  | 4 |3| | |1|
 | Motor Controller- Victor SP | 5 |4 | | |1|
@@ -34,17 +35,17 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 | -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
 | flow regulators (Yellow) |2|2|
 | flow regulators (Blue) |2|2|
-| pessure switch|1|1|
+| pressure switch|1|1|
 | t connectors |17|13|
 | air compressor |3|1|
 | air tanks |3|2|
 | 12 volt solenoids |6|5|
 | 24 volt solenoid |4|
 | gauges|3|3|
-| smc piston |4 |
-| 2 phd cylinders |3|
+| SMC piston |4 |
+| 2 PHD cylinders |3|
 | bimba shifters |4|4|
-| phd 2 1/2 inch throw |1|
+| PHD 2 1/2 inch throw |1|
 | bimba large position|4| 4|
 
 
