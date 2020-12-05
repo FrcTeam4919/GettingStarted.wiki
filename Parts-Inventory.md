@@ -4,9 +4,10 @@ This page is for tracking the location of important parts.
 ## Electrical Controls
 | Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight | List Price | How Acquired |
 -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
-| Robo Rio |2|1|
-| PDP|2|1 |
-| radios |3|1 |
+| Robo Rio |2|1|1|
+| PDP|2|1|1|
+| radios |3|1 |1|
+| radios |3|1 |1|
 | PCM|3|2 |
 | VRM|1|1 |
 | Motor Controller- Talon SR | 6 |
