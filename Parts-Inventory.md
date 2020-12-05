@@ -6,8 +6,10 @@ This page is for tracking the location of important parts.
 -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
 | Robo Rio |2|1|1|
 | PDP|2|1|1|
-| radios |3|1 |1|
-| radios |3|1 |1|
+| Radio: DAP-1522|1| | | |1|
+| Radio: OM5P-AN|1| | | |1|
+| Radio: OM5P-AC|3|1 |1|
+|5-port switch|1|
 | PCM|3|2 |
 | VRM|1|1 |
 | Motor Controller- Talon SR | 6 |
@@ -16,10 +18,11 @@ This page is for tracking the location of important parts.
 | Motor Controller- Talon SRX | 4 |
 | Motor Controller- Victor SPX | 2 |
 | Spike Controller | 4 |
-| light |1| 1 |
+| RSL |7|1|1| |5|
+| Lime Light |1| | | |1|
 | Microsoft HD Camera |2|2|
-| ultrasonic sensor MB1013 |1|
-| prv|1|1|
+| Ultrasonic sensor MB1013 |1|
+| CRV|1| | | |1|
 
 Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/pdf/Victor-SP-Talon-SRX-Info-Sheet.pdf
 
