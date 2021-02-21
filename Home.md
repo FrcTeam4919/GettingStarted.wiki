@@ -33,7 +33,7 @@ The electrical team will be assembling the roboRIO, the motors, the sensors, the
 Link to nifty connectors received in the 2014 KOP : [3M](http://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)
 
 ## The Drive Team
-Those desiring to be drivers should be familiar with the drive station software: http://wpilib.screenstepslive.com/s/4485/m/24192. A good place to start is with the Driver Station software http://wpilib.screenstepslive.com/s/4485/m/24192/l/144976-frc-driver-station-powered-by-ni-labview.
+Those desiring to be drivers should be familiar with the drive station software: https://docs.wpilib.org/en/stable/docs/software/driverstation/index.html. A good place to start is with the Driver Station software https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station.html.
 
 ## Build Team
 
@@ -45,6 +45,7 @@ Those desiring to be drivers should be familiar with the drive station software:
 ### Mechanical Resources (Drive Train)
 * http://www.firstinspires.org/resource-library/frc/mechanical-resources
 * http://link.vex.com/vexpro/jvn-design-calculator
+* http://motors.vex.com
 * https://www.vexrobotics.com/vexpro/examples-guides
 
 ## Pneumatics Team
