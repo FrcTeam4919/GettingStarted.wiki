@@ -45,7 +45,7 @@ Those desiring to be drivers should be familiar with the drive station software:
 ### Mechanical Resources (Drive Train)
 * http://www.firstinspires.org/resource-library/frc/mechanical-resources
 * http://link.vex.com/vexpro/jvn-design-calculator
-* http://motors.vex.com
+* http://motors.vex.com. Introduction at https://motors.vex.com/introduction
 * https://www.vexrobotics.com/vexpro/examples-guides
 
 ## Pneumatics Team
