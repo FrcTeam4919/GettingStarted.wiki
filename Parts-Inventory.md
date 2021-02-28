@@ -52,3 +52,5 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 ## cRIO Parts
 | Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight | List Price | How Acquired |
 | -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
+
+Using the Old Blue PDP: https://www.chiefdelphi.com/t/old-blue-pdp-with-roborio/155949
