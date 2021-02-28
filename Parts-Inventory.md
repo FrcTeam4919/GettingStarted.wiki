@@ -54,3 +54,4 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 | -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
 
 Using the Old Blue PDP: https://www.chiefdelphi.com/t/old-blue-pdp-with-roborio/155949
+Old PDP with VRM: https://www.reddit.com/r/FRC/comments/73bq5r/how_do_we_hook_up_a_vrm_to_a_blue_electronics/
