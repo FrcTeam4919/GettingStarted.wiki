@@ -9,7 +9,6 @@ This page is for tracking the location of important parts.
 | Radio: DAP-1522|1| | | |1|
 | Radio: OM5P-AN|1| | | |1|
 | Radio: OM5P-AC|3|1 |1|
-|5-port switch|1|
 | PCM|3|2 |
 | VRM|2|1 | 1|
 |Power Switch|6|1|1| |4|
