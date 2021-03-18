@@ -16,13 +16,17 @@
 
    > add SB50 connectors to current power supply
 1. Track battery usage and state of charge (for competition batteries only)
-   > Create software to run on the driver station to track the battery usage and 
+   > Create software to run on the driver station to track the battery usage
+ 
    > Make use of Driver station and PDP logs 
+
    > maybe upload to GitHub 
 1. Test batteries and track results
 1. Clean up battery cart
    > shorten cables, designate 
+
    > spots for charging and storing batteries
+
    > add pulse tech maintainer
 1. Use battery flags to indicate state of charge
 1. Store in climate controlled area (not den)
