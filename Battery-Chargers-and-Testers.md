@@ -23,11 +23,9 @@
    > maybe upload to GitHub 
 1. Test batteries and track results
 1. Clean up battery cart
-   > shorten cables, designate 
+   > shorten cables 
 
-   > spots for charging and storing batteries
-
-   > add pulse tech maintainer
+   > designate spots for charging and storing batteries
 1. Use battery flags to indicate state of charge
 1. Store in climate controlled area (not den)
 
