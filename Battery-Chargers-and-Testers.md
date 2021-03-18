@@ -12,7 +12,7 @@
 
     > best set aside ONLY for use at the competition
 1. Use 12V power supply when debugging the RoboRio programming and not using the motors
-   > 12v 10A Power Supply ~0. 50A ~0
+   > 12v 10A Power Supply ~ $20; 50A ~ $80
 
    > add SB50 connectors to current power supply
 1. Track battery usage and state of charge (for competition batteries only)
