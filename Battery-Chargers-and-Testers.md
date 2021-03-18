@@ -18,7 +18,7 @@
 1. Track battery usage and state of charge (for competition batteries only)
    > Create software to run on the driver station to track the battery usage
  
-   > Make use of Driver station and PDP logs 
+   > Make use of Driver station and PDP logs for usage time (on, driving), voltage level, and current draw
 
    > maybe upload to GitHub 
 1. Test batteries and track results
