@@ -8,10 +8,12 @@
 
 # Battery Best Practices
 1. Designate batteries by use
-    > couple older/weaker batteries for prototyping, practicing, demonstration 
+    > couple older/weaker batteries for prototyping, practicing, demonstration
+
     > best set aside ONLY for use at the competition
 1. Use 12V power supply when debugging the RoboRio programming and not using the motors
    > 12v 10A Power Supply ~0. 50A ~0
+
    > add SB50 connectors to current power supply
 1. Track battery usage and state of charge (for competition batteries only)
    > Create software to run on the driver station to track the battery usage and 
