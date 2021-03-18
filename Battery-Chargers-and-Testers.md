@@ -7,7 +7,9 @@
 * [RealPRo RS3](https://www.pulsetech.net/store/battery-maintainers/12v-battery-maintainers/pro-12-rp-redipulse-12-station-battery-maintenance-system.html) $224 Charges 3 batteries and maintains them - no Pulse
 
 # Battery Best Practices
-1. Designate batteries for practice/Demo/prototyping the competition
+1. Designate batteries by use
+    > couple older/weaker batteries for prototyping, practicing, demonstration 
+    > best set aside ONLY for use at the competition
 1. Use 12V power supply when debugging the RoboRio programming and not using the motors
    > 12v 10A Power Supply ~0. 50A ~0
    > add SB50 connectors to current power supply
@@ -22,3 +24,13 @@
    > add pulse tech maintainer
 1. Use battery flags to indicate state of charge
 1. Store in climate controlled area (not den)
+
+# Recommendations for 2021
+1. Implement all best practices
+1. Purchase Battery Beak to solve issue of is it the battery
+1. Purchase pulse tech
+
+# Recommendations for future years
+1. Evaluate 2021 measures
+1. Purchase one or two Real-Pro RS3s depending on competition needs 
+2. When we start winning regionals, purchase CBA to characterize batteries for competition/non competition use 
