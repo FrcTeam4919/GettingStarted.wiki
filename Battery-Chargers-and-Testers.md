@@ -6,7 +6,7 @@
 * [Pulsetech](https://www.pulsetech.net/store/battery-maintainers/12v-battery-maintainers/pro-12-rp-redipulse-12-station-battery-maintenance-system.html) $179.95 Maintains 12 batteries
 * [RealPRo RS3](https://www.pulsetech.net/store/battery-maintainers/12v-battery-maintainers/pro-12-rp-redipulse-12-station-battery-maintenance-system.html) $224 Charges 3 batteries and maintains them - no Pulse
 
-# Battery Practices
+# Battery Best Practices
 * Designate batteries for practice/Demo/prototyping the competition
 * Use 12V power supply when debugging the RoboRio programming and not using the motors
 * > 12v 10A Power Supply ~$20. 50A ~$80
