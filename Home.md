@@ -1,6 +1,6 @@
 # Welcome to the Leodroids, FRC Team 4919
 
-This page is aimed to introduce the FIRST robotics control system to those involved in the build: the mechanical, the electrical, the software, and the drive teams.
+This page is to introduce the FIRST robotics control system to those involved in the build: the mechanical, the electrical, the software, and the drive teams.
 
 For all team members involved in the  build, you should bookmark this page: http://wpilib.screenstepslive.com/s/4485. This is FIRST’s manual on how to build, wire, program, and drive the robot. You will find out about the software, controllers, motors, and sensors we use to make the robot effectively compete. Robot drivers will also find information on the driver station software which runs on our classmate netbook computer.
 
