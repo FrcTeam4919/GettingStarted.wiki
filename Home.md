@@ -2,7 +2,7 @@
 
 This page is to introduce the FIRST robotics control system to those involved in the build: the mechanical, the electrical, the software, and the drive teams.
 
-For all team members involved in the  build, you should bookmark this page: http://wpilib.screenstepslive.com/s/4485. This is FIRST’s manual on how to build, wire, program, and drive the robot. You will find out about the software, controllers, motors, and sensors we use to make the robot effectively compete. Robot drivers will also find information on the driver station software which runs on our classmate netbook computer.
+For all team members involved in the  build, you should bookmark this page: http://docs.wpilib.org. This is FIRST’s manual on how to build, wire, program, and drive the robot. You will find out about the software, controllers, motors, and sensors we use to make the robot effectively compete. Robot drivers will also find information on the driver station software which runs on our classmate netbook computer.
 
 The “brains” of the robot is the roboRIO developed by National Instruments (NI). Those new to FIRST should checkout out this video from NI intruducing the features of the roboRIO: https://www.youtube.com/watch?v=8j4GSG-iNUU
 
