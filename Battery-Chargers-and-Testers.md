@@ -5,6 +5,7 @@
 # Battery Chargers/Maintainers
 * [Pulsetech](https://www.pulsetech.net/store/battery-maintainers/12v-battery-maintainers/pro-12-rp-redipulse-12-station-battery-maintenance-system.html) $179.95 Maintains 12 batteries
 * [RealPRo RS3](https://www.pulsetech.net/store/battery-maintainers/12v-battery-maintainers/pro-12-rp-redipulse-12-station-battery-maintenance-system.html) $224 Charges 3 batteries and maintains them - no Pulse
+* Another source: https://www.batteryminders.com
 
 # Battery Best Practices
 1. Designate batteries by use
