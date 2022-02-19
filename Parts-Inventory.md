@@ -12,11 +12,12 @@ This page is for tracking the location of important parts.
 | PCM|3|2 |
 | VRM|2|1 | 1|
 |Power Switch|6|1|1| |4|
-| Motor Controller- Talon SR | 6 | | | |6|
-| Motor Controller- Spark  | 4 |3| | |1|
+| Motor Controller- Talon SR | 0 | | | | |
+| Motor Controller- Spark  | 5 |0| | | |
+| Motor Controller- Spark MAX | 8 |0| | | |
 | Motor Controller- Victor SP | 5 |4 | | |1|
-| Motor Controller- Talon SRX | 4 |
-| Motor Controller- Victor SPX | 4 |2|
+| Motor Controller- Talon SRX | 0 |
+| Motor Controller- Victor SPX | 14 | |
 | Spike Controller | 4 |
 | RSL |7|1|1| |5|
 | Lime Light |1| | | |1|
