@@ -2,11 +2,10 @@
 This page is for tracking the location of important parts.
 
 ## Electrical Controls
-| Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight | List Price | How Acquired |
--------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
+| Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight |
+-------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | 
 | Robo Rio |2|1|1|
 | PDP|2|1|1|
-| Radio: DAP-1522|1| | | |1|
 | Radio: OM5P-AN|1| | | |1|
 | Radio: OM5P-AC|3|1 |1|
 | PCM|3|2 |
@@ -31,8 +30,8 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 
 
 ## Pneumatic Controls
-| Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight | List Price | How Acquired |
-| -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
+| Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight | 
+| -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | 
 | flow regulators (Yellow) |2|2|
 | flow regulators (Blue) |2|2|
 | pressure switch|1|1|
@@ -50,8 +49,11 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 
 
 ## cRIO Parts
-| Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight | List Price | How Acquired |
-| -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | -------- | -------- |
+| Part Name or Description | Total  | On Comp Bot | On Franken Bot | On Demo Bot| Spares | Weight |
+| -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- |
+| Radio: DAP-1522|1| | | |1|
+| Robo Rio |2|1|1|
+| PDP|2|1|1|
 
 Using the Old Blue PDP: https://www.chiefdelphi.com/t/old-blue-pdp-with-roborio/155949
 Old PDP with VRM: https://www.reddit.com/r/FRC/comments/73bq5r/how_do_we_hook_up_a_vrm_to_a_blue_electronics/
