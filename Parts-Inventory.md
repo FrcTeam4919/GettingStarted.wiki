@@ -6,6 +6,7 @@ This page is for tracking the location of important parts.
 -------------------------- | ----- | -------- | 
 | Robo Rio |2|
 | PDP|2|
+| Blue PDP | 1 |
 | Radio: OM5P-AN|1|
 | Radio: OM5P-AC|3|
 | PCM|3|
@@ -30,7 +31,7 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 
 
 ## Pneumatic Controls
-| Part Name or Description | Total  | Weight | 
+| Part Name or Description | Qty  | Weight | 
 | -------------------------- | ----- |  -------- | 
 | flow regulators (Yellow) |2|
 | flow regulators (Blue) |2|
@@ -42,20 +43,20 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 | gauges|3|
 
 ### Cylinders
-| Part Name or Description | Stroke | Volume | Total  | On Comp Bot | Spares | Weight | 
-| -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | 
+| Part Name or Description | Stroke | Volume | Qty  | Weight | 
+| -------------------------- | ----- | ----------- | -------- | -------- | 
 | SMC cylinder  | | | 4 |
 | 2 PHD cylinders | | |3|
-| Bimba shifters | | |4|4|
+| Bimba shifters | | |4||
 | PHD 2 1/2 inch throw | | |1|
-| bimba large position| | |4| 4|
+| bimba large position| | |4| |
 
 
-## cRIO Parts
-| Part Name or Description | Total  | 
+## Networking Parts
+| Part Name or Description | Qty  | 
 | -------------------------- | ----- |
 | Radio: DAP-1522|1| 
-| Blue PDP|2 |
+| 10/100 Switches | 2 |
 
 Using the Old Blue PDP: https://www.chiefdelphi.com/t/old-blue-pdp-with-roborio/155949
 Old PDP with VRM: https://www.reddit.com/r/FRC/comments/73bq5r/how_do_we_hook_up_a_vrm_to_a_blue_electronics/
