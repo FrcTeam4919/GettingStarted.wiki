@@ -35,17 +35,20 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 | flow regulators (Yellow) |2|2|
 | flow regulators (Blue) |2|2|
 | pressure switch|1|1|
-| t connectors |17|13|
 | air compressor |3|1|
 | air tanks |3|2|
 | 12 volt solenoids |6|5|
 | 24 volt solenoid |4|
 | gauges|3|3|
-| SMC piston |4 |
-| 2 PHD cylinders |3|
-| bimba shifters |4|4|
-| PHD 2 1/2 inch throw |1|
-| bimba large position|4| 4|
+
+### Cylinders
+| Part Name or Description | Stroke | Volume | Total  | On Comp Bot | Spares | Weight | 
+| -------------------------- | ----- | ----------- | --------------- | --------- | -------- | -------- | 
+| SMC cylinder  | | | 4 |
+| 2 PHD cylinders | | |3|
+| Bimba shifters | | |4|4|
+| PHD 2 1/2 inch throw | | |1|
+| bimba large position| | |4| 4|
 
 
 ## cRIO Parts
