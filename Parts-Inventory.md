@@ -5,25 +5,23 @@ This page is for tracking the location of important parts.
 | Part Name or Description | Qty  | Weight |
 -------------------------- | ----- | -------- | 
 | Robo Rio |2|
+| Radio: OM5P-AC|3|
+| RSL |7|
 | PDP|2|
 | Blue PDP | 1 |
-| Radio: OM5P-AN|1|
-| Radio: OM5P-AC|3|
-| PCM|3|
-| VRM|2|
-|Power Switch|6|
-| Motor Controller- Talon SR | 0 |
+| Power Switch|6|
+| PCM |3|
+| VRM |2|
 | Motor Controller- Spark  | 5 |
 | Motor Controller- Spark MAX | 8 |
 | Motor Controller- Victor SP | 5 |
 | Motor Controller- Talon SRX | 0 |
 | Motor Controller- Victor SPX | 14 | |
 | Spike Controller | 4 |
-| RSL |7|
 | Lime Light |1|
 | Microsoft HD Camera |2|
 | Ultrasonic sensor MB1013 |1|
-| CRV|1| 
+| CRV |1| What is this? |
 
 Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/pdf/Victor-SP-Talon-SRX-Info-Sheet.pdf
 
@@ -56,6 +54,7 @@ Note: Victor SP is same as Talon SRX https://www.ctr-electronics.com/downloads/p
 | Part Name or Description | Qty  | 
 | -------------------------- | ----- |
 | Radio: DAP-1522|1| 
+| Radio: OM5P-AN|1|
 | 10/100 Switches | 2 |
 
 Using the Old Blue PDP: https://www.chiefdelphi.com/t/old-blue-pdp-with-roborio/155949
