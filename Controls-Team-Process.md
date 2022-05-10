@@ -70,6 +70,7 @@ Note: This workflow can adapt to pneumatic system
 * Procure “gauged” or “automatic” wire strippers, and ratcheting crimpers
 * Make a template for electrical system
 * Create table of component specs
-   * Size, Weight, Mounting hole sizes and positions,
+   * Size, Weight, Mounting hole sizes and positions
+* View the battery voltage log after using robot: https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station-log-viewer.html#using-the-graph-display
 
 # Multimeter Use
