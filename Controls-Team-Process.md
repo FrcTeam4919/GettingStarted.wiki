@@ -22,6 +22,7 @@ Note: This workflow can adapt to pneumatic system
 * Ensure components are easily accessible
    * Don’t want to disassemble the chassis to fix wire on a buried motor controller
    * Robot inspectors need to see the wiring and components
+
 # Power Flow
 * Minimize length of power wiring
 * Give priority to minimizing lengths of connections carrying the highest currents:
@@ -74,3 +75,8 @@ Note: This workflow can adapt to pneumatic system
 * View the battery voltage log after using robot: https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station-log-viewer.html#using-the-graph-display
 
 # Multimeter Use
+* TBD
+
+# References
+* http://cougartech.org/resources/Training/2-Components%20and%20FIRST%20System%20Structure/CTElect2-Electrical%20Design-Layout-Wiring.pdf
+* https://www.chiefdelphi.com/uploads/default/original/3X/8/2/8299f0e46fd5d51ae6feb5dd6a52d3363d0d28a0.pptx
