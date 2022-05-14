@@ -1,10 +1,10 @@
-Friday Morining:
+# Friday Morining:
 * ⦁	configure radio
 * ⦁	wire check
 * ⦁	battery list (with matches)
 * ⦁	check connections
 * ⦁	check battery wires
-Between Matches:
+# Between Matches:
 * ⦁	Battery!!!!
 * ⦁	Bumpers
 * ⦁	Air pressure/release valve
@@ -12,6 +12,6 @@ Between Matches:
 * ⦁	joystick
 * ⦁	button
 * ⦁	code
-Things to do if not Busy:
+# Things to do if not Busy:
 * ⦁	universal connectors on xtra motors
 * ⦁	filing sharp edges
