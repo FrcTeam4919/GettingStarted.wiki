@@ -1,4 +1,4 @@
-# Welcome to the Leodroids, FRC Team 4919
+# Welcome to Team Ronin, FRC Team 4919
 
 This page is to introduce the FIRST robotics control system to those involved in the build: the mechanical, the electrical, the software, and the drive teams.
 
