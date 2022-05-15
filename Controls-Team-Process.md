@@ -53,7 +53,7 @@ Note: This workflow can adapt to pneumatic system
 
 # Battery Best Practices
 1. Designate batteries by use
-  1. Identify batteries with the year in which the battery entered service, and a sequential number.
+    > Identify batteries with the year in which the battery entered service, and a sequential number.
     > couple older/weaker batteries for prototyping, practicing, demonstration
     > best set aside ONLY for use at the competition
 1. Use 12V power supply when debugging the RoboRio programming and not using the motors
