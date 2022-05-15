@@ -50,10 +50,25 @@ Note: This workflow can adapt to pneumatic system
 
 # Battery Management
 * Do not use included hardware - DO USE #10 bolt and **nylock** nut 
-* To do: Batteries identify the team (4919) and the year in which the battery entered service, and a sequential number.
-* Charge battery after use
+
+# Battery Best Practices
+1. Designate batteries by use
+  1. Identify batteries with the year in which the battery entered service, and a sequential number.
+    > couple older/weaker batteries for prototyping, practicing, demonstration
+    > best set aside ONLY for use at the competition
+1. Use 12V power supply when debugging the RoboRio programming and not using the motors
+   > add SB50 connectors to current power supply (about a 3A to 5A supply)
+   > optionally invest in higher current supply: 10A Power Supply is about $20 
+1. Track battery usage and state of charge (for competition batteries only)
+   > Create software to run on the driver station to track the battery usage
+   > Make use of Driver station and PDP logs for usage time (on, driving), voltage level, and current draw
+   > maybe upload to GitHub 
+1. Test batteries and track results
+
 
 # Examples
+See Resources slides
+
 
 # Construction Techniques - Wires
 * From FRC 2587 Electrical Layout and Construction Guidelines Rev. 04
