@@ -1,6 +1,6 @@
 To Do
 # Drive System Training 
-## driver station software
+## Driver station software
 ## Operator Console
 # Troubleshooting the robot
 # Driving Skill Building
