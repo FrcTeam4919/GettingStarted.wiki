@@ -6,11 +6,16 @@ During the build season, Team Ronin organizes into mechanical, control, and soft
 
 FIRST has an excellent resources at http://docs.wpilib.org. **All** team members should bookmark this page. It is FIRST’s manual on how to design, build, wire, program, and drive the robot. You will find out about the software, controllers, motors, and sensors we use to make the robot effectively compete. Robot drivers will also find information on the driver station software. This page though is specific to what Team Ronin and each build teams do.
 
-## The Github Repository
-Importantly when getting started with Team Ronin is getting a GitHub account to contribute to documenting the Robot. We use getup to document how we design, build and code the robot each year. Sign up at https://github.com/signup, you will need to enter your e-mail address, create a username, and create a password.
+## The GitHub Repository
+Importantly when getting started with Team Ronin is getting a GitHub account to contribute to documenting the Robot. We use GitHub to document the design, build and code of the robot each year. Sign up at https://github.com/signup, you will need to enter your e-mail address, create a username, and create a password.
+
+# Pre Season
+* Training
+* Setup Repository
+* First Choice
 
 # The System Engineering Process
-
+[System Engineering Process](https://github.com/FrcTeam4919/GettingStarted/wiki/System-Engineering-Process)
 
 
 # Build Teams
