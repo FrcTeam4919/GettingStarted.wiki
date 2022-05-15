@@ -1,11 +1,11 @@
 To Do
-* Training on using driver station software
-* Trouble shooting the robot
-* Driving Skill Building
+# Training on using driver station software
+# Troubleshooting the robot
+# Driving Skill Building
   * Turning the Robot
   * Positioning the Robot
   * Driving Robot at Speed
-* Drive team practica
+# Drive team practice
   * Roles and Responsibilities of each team member
   * Working as a team
   * Working with other teams
