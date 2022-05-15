@@ -79,4 +79,4 @@ Note: This workflow can adapt to pneumatic system
 
 # References
 * http://cougartech.org/resources/Training/2-Components%20and%20FIRST%20System%20Structure/CTElect2-Electrical%20Design-Layout-Wiring.pdf
-* https://www.chiefdelphi.com/uploads/default/original/3X/8/2/8299f0e46fd5d51ae6feb5dd6a52d3363d0d28a0.pptx
+* [FRC 2587 Electrical Layout and Construction Guidelines Rev. 04](https://www.chiefdelphi.com/uploads/default/original/3X/8/2/8299f0e46fd5d51ae6feb5dd6a52d3363d0d28a0.pptx)
