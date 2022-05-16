@@ -20,10 +20,10 @@ Importantly when getting started with Team Ronin is getting a GitHub account to 
 
 # Build Teams
 ## The Mechanical Team
-
+Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements.
 
 ## The Software Team
-Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. Using GitHub enables multiple developers to contribute, ensures the latest version of our code is available to our team, and meets the FIRST spirit of sharing with other teams.
+Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. Using GitHub enables multiple developers to contribute, ensures the latest version of our code is available to our team, and meets the FIRST spirit of sharing with other teams. Create the repository for the current year Robot's code and design. Update software on development computers, driver stations, and control components: RoboRio, Radio, PCM, etc.
 
 ## The Controls Team
 The controls team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with the hardware overview: The FRC control system hardware overview at https://docs.wpilib.org/en/stable/docs/controls-overviews/control-system-hardware.html. 
