@@ -19,7 +19,7 @@ The software team should watch the following vides on Robot Builder and Command-
 * When the robot design is settled enough, start mapping the robot's systems to software subsystems (nouns) and the robot's functions (verbs) to commands.
 * Map the commands to Joystick buttons
 
-# Remember the RobotBuilder Process
+## Remember the RobotBuilder Process
 * Create subsystems and commands
 * Export to Java
 * edit the subsystem code to add the functions calls necessary to match the commands
