@@ -1,4 +1,7 @@
 # Software Getting Started
+
+
+#Pre-Season
 For the software team, there are a few things we can do to prepare ourselves for the competition. To get started programming the robot, you will need to do the following:
 1. Download and install the robot development environment. The detailed instructions from FIRST for installing the WPILib libraries and VSCode IDE can be found at: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html.
 1. Download and install the github desktop source code management (SCM) client. Detailed instructions for setting up the Github Desktop Client can be found at https://help.github.com/en/desktop/getting-started-with-github-desktop/installing-github-desktop.
