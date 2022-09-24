@@ -36,7 +36,10 @@ To Do
     * 25 by 50 level. Difficult access
     * Possibly being used by others,
     * Restrooms
-  * FootHills Christian Basketball court
+* River Valley
+    * Possibly courtyard of 10 by 30? Difficult access
+    * Restrooms, Power  
+* FootHills Christian Basketball court
     * 40 by 65 level. Need to ask and arrange access, easy access
     * Restrooms, power. Possibly arrange storage.
 # Resources
