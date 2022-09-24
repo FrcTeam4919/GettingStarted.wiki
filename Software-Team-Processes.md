@@ -17,9 +17,7 @@ The software team should watch the following vides on Robot Builder and Command-
 * http://www.youtube.com/watch?v=Y1GGCM2Re5Y
 
 # Software Workflow During Build Season
-* First create a repository in Github 
-  ** Name t Robot_YEAR where YEAR is the 4 digit year. 
-  ** It is easiest to create in github first. make sure to select Java type so GitHub adds a Java .gitignore
+* First create a repository in Github. Name it Robot_YEAR where YEAR is the 4 digit year. It is easiest to create in github first. Make sure to select Java type so GitHub adds a Java .gitignore
 * Start off naming robot in RobotBuilder with Robot_YEAR where YEAR is the 4 digit year. It is easier if the name matches our GitHub naming scheme. Make sure the directory is set to the GitHub directory.
 * When the robot design is settled enough, start mapping the robot's systems to software subsystems (nouns) and the robot's functions (verbs) to commands.
 * Map the commands to Joystick buttons
