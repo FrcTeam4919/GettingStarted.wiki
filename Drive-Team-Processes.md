@@ -42,6 +42,9 @@ To Do
 * FootHills Christian Basketball court
     * 40 by 65 level. Need to ask and arrange access, easy access
     * Restrooms, power. Possibly arrange storage.
+## Storage Requirements
+  * Cart: 25” deep by 37” long by 45” tall
+  * Driver stations 5’ by ?? Long by ?? Deep 
 # Resources
 ## Links to other teams
   * https://blog.thebluealliance.com/2018/02/12/how-to-train-your-driveteam/
