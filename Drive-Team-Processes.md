@@ -39,3 +39,8 @@ To Do
   * FootHills Christian Basketball court
     * 40 by 65 level. Need to ask and arrange access, easy access
     * Restrooms, power. Possibly arrange storage.
+# Resources
+## Links to other teams
+  * https://blog.thebluealliance.com/2018/02/12/how-to-train-your-driveteam/
+  * https://blog.thebluealliance.com/2016/01/08/keys-to-a-successful-drive-team-an-interview-with-travis-covington/
+  * http://team2168.org/images/stories/OrganizationDocuments/Driver%20Training_8.22.11.pdf
