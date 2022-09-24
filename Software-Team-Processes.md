@@ -6,7 +6,7 @@ For the software team, there are a few things we can do to prepare ourselves for
 1. Download and install the robot development environment. The detailed instructions from FIRST for installing the WPILib libraries and VSCode IDE can be found at: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html.
 1. Download and install the github desktop source code management (SCM) client. Detailed instructions for setting up the Github Desktop Client can be found at https://help.github.com/en/desktop/getting-started-with-github-desktop/installing-github-desktop.
 
-After all the software is installed, take a few minutes to complete the Github tutorial (https://guides.github.com/activities/hello-world/) to be familiar with Github.  If you are new to the source code management (SCM) concept, you may want also to view the short (1 minute) youtube video:  “What is the difference between Git and GitHub?” at https://www.youtube.com/watch?v=xKVlZ3wFVKA&list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD
+After all the software is installed, take a few minutes to complete the Github tutorial (https://guides.github.com/activities/hello-world/) to be familiar with Github.  If you are new to version control system (VCS) concept, you may want also to view the short (1 minute) youtube video:  “What is the difference between Git and GitHub?” at https://www.youtube.com/watch?v=xKVlZ3wFVKA&list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD
 
 The software team should watch the following vides on Robot Builder and Command-based robots (multi-part video series, watch in order):
 * http://www.youtube.com/watch?v=k7PaYcjDEDc
