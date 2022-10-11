@@ -27,7 +27,7 @@ To Do
   * Driveway 
     * 15 by 45 somewhat level. Easy access
     * Exclusive use
-    * Has power, battery charger, storage space or driver stations and robots, chairs, water and restroom
+    * Has power, battery charger, storage space (robot cart 24” by 38” by 48” tall), chairs, and restroom
   * Northmont Park (Concrete Pad North of restrooms
     * 15 by 25 level. Easy access. Not likely to being used
     * Restrooms
