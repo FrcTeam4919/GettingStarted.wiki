@@ -3,6 +3,8 @@ To Do
 ## Driver Station software
 ## Operator Console
 ## Troubleshooting the Robot
+### Network Issues
+### Power Issues
 ## Drive Base Types
 # Driver Team Skill Building
 ## Teamwork Skills
