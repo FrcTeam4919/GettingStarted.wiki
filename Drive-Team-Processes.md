@@ -2,7 +2,7 @@ To Do
 # Drive System Training 
 ## Driver Station software
 ## Operator Console
-## Troubleshooting the robot
+## Troubleshooting the Robot
 ## Drive Base Types
 # Driver Team Skill Building
 ## Teamwork Skills
