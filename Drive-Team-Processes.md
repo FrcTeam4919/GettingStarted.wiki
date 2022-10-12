@@ -1,11 +1,3 @@
-To Do
-# Drive System Training 
-## Driver Station software
-## Operator Console
-## Troubleshooting the Robot
-### Network Issues
-### Power Issues
-## Drive Base Types
 # Driver Team Skill Building
 ## Teamwork Skills
   * Roles and Responsibilities of individual team member and team
@@ -15,14 +7,21 @@ To Do
   * Turning the Robot
   * Positioning the Robot
   * Driving Robot at Speed
+## Technical Skills 
+### Driver Station Software
+### Operator Console
+### Troubleshooting the Robot
+#### Network Issues
+#### Power Issues
+### Drive Base Types
 # Drive team practice
 ## Team Work Practice
-  * Team v Team scrimmage
-  * Timed Practice
-  * Competition round practice
-## Drive Work Practice
-  * Drive between field positions.   
-  * Maintaining Situational Awareness 
+### Team v Team scrimmage
+### Timed Practice
+### Competition round practice
+## Driving Drills and Practice
+### Drive between field positions
+### Maintaining Situational Awareness 
 ## Practice Areas
   * Driveway 
     * 15 by 45 somewhat level. Easy access
