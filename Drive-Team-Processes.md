@@ -7,6 +7,9 @@
   * Turning the Robot
   * Positioning the Robot
   * Driving Robot at Speed
+### Knowing the Rules
+### Offensive
+### Defensive
 ## Technical Skills 
 ### Driver Station Software
 ### Operator Console
