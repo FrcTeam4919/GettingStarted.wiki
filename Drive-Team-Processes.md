@@ -50,12 +50,40 @@ Basic Skills to practice:
 The DRIVERS typically pay close attention to the robot and sometimes may not have great whole field situational awareness.  The COACH tries to help in those instances, but ideally the COACH is ensuring the alliance is executing the strategy.  Sometimes that requires standing behind one of your partners to ensure they are executing the strategy to the agreed upon plan, other times you can bounce around and pay more attention to the robot(s). Ideally though, the DRIVERS have enough practice and are comfortable enough with the robot that individual robot actions do not need to be watched.  In the last few years I cannot recall watching the robot that closely unless there was a mechanical or electrical issue that we were trying to diagnose through the glass. 
 
 ### Knowing the Rules
+Every member of the DRIVE TEAM should know the rules completely. The DRIVE TEAM muse strive to perfect the understanding of and application of the rules to avoid penalties. Penalties lower both the score in the match and the reputation as a collective team. Many matches have been decided on one mere penalty.
+
+Good teams with robust scouting will make note of rule violations by other teams.  
+
 
 ### Offensive
+Driving principles, driving strategies and driving strategies.
+
+### Offensive Principles
+* Drive to win - Your job is to drive to win, the pit crew's job is to fit the robot and keep it in working order.
+* Protect your appendages - some robot elements extend beyond the perimeter, protect them.
+* Avoid tunnel Vision - be a role player not a sole player, work with teammates and not against them.
+* Drive with Finesse - good driving requires precision, **time is priceless** don't waste it
+
+### Offensive Strategies
+* Position/defined role - each alliance member performs specified role during match, may involve performing specific tasks
+* Zone - each alliance member stays in certain locations in the field, prevents self interference, can complicate moving game pieces
+
+### Offensive Styles
+* Aggressive - Brute force, needs string drive train, 
+* Avoidance - Constant motion, speed and smoothness are necessary, 
 
 ### Defensive
+### Defensive Principles
+* Don't play chicken with referee - play best defense, but don't acquire penalties
+* Adapt to the environment - fast game with many unexpected events! know how to move a dead robot to block your opponent
+* Anticipate - anticipate direction so you are not outmaneuvered, take note of opponents' robot capabilities and driving styles before match
 
+### Defensive Strategies/Styles
+* Attack
+* Protect
+* Lure
 
+  
 ## Technical Skills 
 All members of the DRIVE TEAM are encouraged to have knowledge of the basic functionality of the ROBOT, such as the location and operation of the main circuit breaker, connecting and resetting joysticks or gamepads from the OPERATOR CONSOLE, and removing the ROBOT from the FIELD.
 
