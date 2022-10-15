@@ -33,9 +33,13 @@ While the TECHNICIAN may be the primary technical member of the DRIVE TEAM, all 
 The HUMAN PLAYER manipulates game pieces throughout the match. The role of the human player is specific to each game. For example, a human player may enter pieces into the field through a designated station.
 
 ## Driving Skills
+Before you even get into game-specific drills, the driver and operator need to be extremely comfortable with the controls. Ideally these buttons/joysticks are not changing. Any time spent on the controls is valuable, regardless of what drivers are doing.
+
+Basic Skills to practice:
   * Turning the Robot
   * Positioning the Robot
   * Driving Robot at Speed
+
 ### Knowing the Rules
 ### Offensive
 ### Defensive
@@ -47,6 +51,12 @@ The HUMAN PLAYER manipulates game pieces throughout the match. The role of the h
 #### Power Issues
 ### Drive Base Types
 # Drive team practice
+
+Boil the game and your robot down to anything you could do in a match. The COACH, with the DRIVE team, should figure out specific paths/plays that they can run through with their drive team. 
+  * Mock matches- ideal match, average match, worst case scenario matches (think about anything that could go wrong like an encoder getting unplugged or mechanism failure)
+  * Mock matches/runs with defense
+  * Mock matches/runs with other teams (if possible, on a full field/with teams you’ll be competing with)
+
 ## Team Work Practice
 ### Team v Team scrimmage
 ### Timed Practice
