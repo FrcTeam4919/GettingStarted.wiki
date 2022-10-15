@@ -54,10 +54,6 @@ Every member of the DRIVE TEAM should know the rules completely. The DRIVE TEAM 
 
 Good teams with robust scouting will make note of rule violations by other teams.  
 
-
-### Offensive
-Driving principles, driving strategies and driving strategies.
-
 ### Offensive Principles
 * Drive to win - Your job is to drive to win, the pit crew's job is to fit the robot and keep it in working order.
 * Protect your appendages - some robot elements extend beyond the perimeter, protect them.
@@ -72,7 +68,6 @@ Driving principles, driving strategies and driving strategies.
 * Aggressive - Brute force, needs string drive train, 
 * Avoidance - Constant motion, speed and smoothness are necessary, 
 
-### Defensive
 ### Defensive Principles
 * Don't play chicken with referee - play best defense, but don't acquire penalties
 * Adapt to the environment - fast game with many unexpected events! know how to move a dead robot to block your opponent
