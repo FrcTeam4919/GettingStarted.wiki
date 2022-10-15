@@ -8,6 +8,13 @@ A DRIVE TEAM is a set of up to 5 people responsible for team performance for a s
 | HUMAN PLAYER | a game piece manager | Game Dependent | Game Dependent |
 | TECHNICIAN | a resource for ROBOT troubleshooting, setup, and removal from the FIELD | 1 | any team member, must wear “TECHNICIAN” button |
 
+During the pre-season, a robot drive team is formed and trained to make sure they are ready to compete. Team Ronin uses a joysticks and a button board to run their robot, so the DRIVE TEAM must be able to communicate with each other using a minimum of words.
+
+## Teamwork Skills
+  * Roles and Responsibilities of individual team member and team
+  * Working as a team
+  * Working with other teams
+
 The COACH relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary.
 
 The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROBOT connectivity, OPERATOR CONSOLE troubleshooting, and post- MATCH removal of the ROBOT. Some pre-MATCH responsibilities for the TECHNICIAN may include, but are not limited to:
@@ -21,12 +28,6 @@ The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROB
 
 While the TECHNICIAN may be the primary technical member of the DRIVE TEAM, all members of the DRIVE TEAM are encouraged to have knowledge of the basic functionality of the ROBOT, such as the location and operation of the main circuit breaker, connecting and resetting joysticks or gamepads from the OPERATOR CONSOLE, and removing the ROBOT from the FIELD.
 
-During the pre-season, a robot drive team is formed and trained to make sure they are ready to compete. Team Ronin uses a joysticks and a button board to run their robot, so the DRIVE TEAM must be able to communicate with each other using a minimum of words.
-
-## Teamwork Skills
-  * Roles and Responsibilities of individual team member and team
-  * Working as a team
-  * Working with other teams
 ## Driving Skills
   * Turning the Robot
   * Positioning the Robot
@@ -82,4 +83,5 @@ During the pre-season, a robot drive team is formed and trained to make sure the
   * https://www.youtube.com/watch?v=Yj9cS4-OFXk
   * https://media.team254.com/2014/02/Team_254_FRC_Driver_Selection_Criteria-2013-2014.pdf
   * https://www.applepirobotics.org/files/Apple_Pi_Robotics_Handbook_10_5_12_Final.pdf
+  * https://docs.google.com/document/d/1g8PGNpK7okFYQP9rWxHjtAjz9lWLb1tqSuwuf3f9f5M/edit
 
