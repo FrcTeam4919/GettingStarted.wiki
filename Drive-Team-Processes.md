@@ -89,7 +89,7 @@ _Of course, I’m not here to sell you things, but you might not have to buy a s
 ## Driving Drills and Practice
 
 ### Drive between field positions
-With single robot and simulated field, practice driving to get feel for speed and maneuverability of robot. Use feedback to modify robot and/or game strategies. Also exercise autonomous to feedback to software team.
+With single robot and simulated field, practice driving to get feel for speed and maneuverability of robot. This could be as simple and starting and stopping on a line. Use feedback to modify robot and/or game strategies. Also exercise autonomous to feedback to software team.
 
 ### Mock Match
 With single robot, practice scoring with timed match and simulated field. Exercise specific paths/plays that might occur when employing  strategies in different scenarios:
