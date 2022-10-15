@@ -45,7 +45,6 @@ Basic Skills to practice:
   * Positioning the Robot
   * Driving Robot at Speed
 
-
 ### Maintaining Situational Awareness 
 The DRIVERS typically pay close attention to the robot and sometimes may not have great whole field situational awareness.  The COACH tries to help in those instances, but ideally the COACH is ensuring the alliance is executing the strategy.  Sometimes that requires standing behind one of your partners to ensure they are executing the strategy to the agreed upon plan, other times you can bounce around and pay more attention to the robot(s). Ideally though, the DRIVERS have enough practice and are comfortable enough with the robot that individual robot actions do not need to be watched.  In the last few years I cannot recall watching the robot that closely unless there was a mechanical or electrical issue that we were trying to diagnose through the glass. 
 
@@ -114,8 +113,13 @@ Ideally, game strategies are usually determined and practiced at before the comp
 
 Driving practice is intended to give the drive team direct, hands on experience with the robot and to get good at it.
 
-### Drive between field positions
-With single robot and simulated field, practice driving to get feel for speed and maneuverability of robot. This could be as simple and starting and stopping on a line. Use feedback to modify robot and/or game strategies. Also exercise autonomous to feedback to software team.
+### Drills
+* Drive between field positions
+  * With single robot and simulated field, practice driving to get feel for speed and maneuverability of robot. This could be as simple and starting and stopping on a line. Use feedback to modify robot and/or game strategies. Also exercise autonomous to feedback to software team.
+
+* Slalom Course
+* Three Point turn
+* Others: 45s, Juke, Evade, Narrow Escape
 
 ### Mock Match
 With single robot, practice scoring with timed match and simulated field. The DRIVERS know what strategy to execute well before the match and can coordinate that themselves with the other alliance partners and then can ideally execute it without the coach. Exercise specific paths/plays that might occur when employing  strategies in different scenarios:
