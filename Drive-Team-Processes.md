@@ -1,4 +1,7 @@
 # Driver Team Skill Building
+
+Form a robot drive team and make sure they are ready to compete. Most teams use two joysticks to run their robot, so the student operators must be able to communicate with each other using a minimum of words. The drive coach can be a student or adult but cannot score for the team. This person relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary.
+
 ## Teamwork Skills
   * Roles and Responsibilities of individual team member and team
   * Working as a team
@@ -55,3 +58,4 @@
   * https://blog.thebluealliance.com/2018/02/12/how-to-train-your-driveteam/
   * https://blog.thebluealliance.com/2016/01/08/keys-to-a-successful-drive-team-an-interview-with-travis-covington/
   * http://team2168.org/images/stories/OrganizationDocuments/Driver%20Training_8.22.11.pdf
+  * https://www.youtube.com/watch?v=Yj9cS4-OFXk
