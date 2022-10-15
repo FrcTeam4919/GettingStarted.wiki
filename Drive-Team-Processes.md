@@ -19,16 +19,7 @@ The COACH relays referee information, assists the team in predetermined strategi
  
 The DRIVERS are responsible for controlling the robot. The main DRIVER controls the movement of the robot around the field. as well as the shooter. The operator DRIVER controls any game element features of the robot, such as arms or elevators. A shooter may be controlled by the main or operator DRIVER. These students work together to score as many points as possible.
 
-The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROBOT connectivity, OPERATOR CONSOLE troubleshooting, and post- MATCH removal of the ROBOT. Some pre-MATCH responsibilities for the TECHNICIAN may include, but are not limited to:
-  * location of the ROBOT radio, its power connection, and understanding of its indicator lights
-  * location of the roboRIO and understanding of its indicator lights
-  * username and password for the OPERATOR CONSOLE
-  * restarting the Driver Station and Dashboard software on the OPERATORCONSOLE
-  * changing the bandwidth utilization (e.g. camera resolution, frame rate, etc.)
-  * changing a battery
-  * charging pneumatics
-
-While the TECHNICIAN may be the primary technical member of the DRIVE TEAM, all members of the DRIVE TEAM are encouraged to have knowledge of the basic functionality of the ROBOT, such as the location and operation of the main circuit breaker, connecting and resetting joysticks or gamepads from the OPERATOR CONSOLE, and removing the ROBOT from the FIELD.
+The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROBOT connectivity, OPERATOR CONSOLE troubleshooting, and post-MATCH removal of the ROBOT. See below for some pre-MATCH responsibilities for the TECHNICIAN. 
 
 The HUMAN PLAYER manipulates game pieces throughout the match. The role of the human player is specific to each game. For example, a human player may enter pieces into the field through a designated station.
 
@@ -39,11 +30,21 @@ Basic Skills to practice:
   * Turning the Robot
   * Positioning the Robot
   * Driving Robot at Speed
-
 ### Knowing the Rules
 ### Offensive
 ### Defensive
 ## Technical Skills 
+All members of the DRIVE TEAM are encouraged to have knowledge of the basic functionality of the ROBOT, such as the location and operation of the main circuit breaker, connecting and resetting joysticks or gamepads from the OPERATOR CONSOLE, and removing the ROBOT from the FIELD.
+
+Responsibilities for the TECHNICIAN may include, but are not limited to:
+  * location of the ROBOT radio, its power connection, and understanding of its indicator lights
+  * location of the roboRIO and understanding of its indicator lights
+  * username and password for the OPERATOR CONSOLE
+  * restarting the Driver Station and Dashboard software on the OPERATORCONSOLE
+  * changing the bandwidth utilization (e.g. camera resolution, frame rate, etc.)
+  * changing a battery
+  * charging pneumatics
+
 ### Driver Station Software
 ### Operator Console
 ### Troubleshooting the Robot
@@ -51,19 +52,25 @@ Basic Skills to practice:
 #### Power Issues
 ### Drive Base Types
 # Drive team practice
-
 Boil the game and your robot down to anything you could do in a match. The COACH, with the DRIVE team, should figure out specific paths/plays that they can run through with their drive team. 
-  * Mock matches- ideal match, average match, worst case scenario matches (think about anything that could go wrong like an encoder getting unplugged or mechanism failure)
+  * Mock matches-ideal match, average match, worst case scenario matches (think about anything that could go wrong like an encoder getting unplugged or mechanism failure)
   * Mock matches/runs with defense
   * Mock matches/runs with other teams (if possible, on a full field/with teams you’ll be competing with)
-
-## Team Work Practice
-### Team v Team scrimmage
-### Timed Practice
-### Competition round practice
+## Teamwork Practice
 ## Driving Drills and Practice
 ### Drive between field positions
+With single robot and simulated field, practice driving to get feel for speed and maneuverability of robot. Use feedback to modify robot and/or game strategies. Also exercise autonomous to feedback to software team.
+### Mock Match
+With single robot, practice scoring with timed match and simulated field. Exercise specific paths/plays that might occur when employing  strategies in different scenarios:
+   * ideal match, 
+   * average match,
+   * worst case scenario matches
+### Simulated Competition Practice
+With two robots, practice a timed match on simulated field. Exercise specific paths/plays that might occur when 2nd robot acts as defense.
+### Team v Team scrimmage
+   * Mock match with other teams (if possible)
 ### Maintaining Situational Awareness 
+
 ## Practice Areas
   * Driveway 
     * 15 by 45 somewhat level. Easy access
