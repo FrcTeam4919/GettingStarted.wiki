@@ -61,8 +61,11 @@ Some team building computer games from https://blog.thebluealliance.com/2018/02/
 _Given the theme of this year’s game, I think it only appropriate to bring to light the video game theory of driver training.  Fast paced, multiplayer, teamwork based games can be invaluable to driver skills and reaction time, below, a short list._
 
   _* [Lovers in a Dangerous Spacetime](http://store.steampowered.com/app/252110/Lovers_in_a_Dangerous_Spacetime/) – Fast paced multi-player with delicate reaction times.  You rely heavily on your teammates._
+
   _* [Overcooked](http://store.steampowered.com/app/448510/Overcooked/) – Time management based, multi-player cooking game.  Not as easy as it seems, has bested many._
+
   _* [Keep Talking and Nobody Explodes ](http://store.steampowered.com/app/341800/Keep_Talking_and_Nobody_Explodes/)– Two player bomb defusal game, heavy leanings on communication and teamwork.  Easy to see how people improve over time._
+
   _* [Super Meat Boy](http://store.steampowered.com/app/40800/Super_Meat_Boy/) – While this may seem like just an action platformer, the difficulty ramp and retro visuals make it both an easily addictive play, and good training.  I’ve lost more time than I can count at basic levels in this game…_
 
 _Of course, I’m not here to sell you things, but you might not have to buy a single thing.  Ask your students / teammates and I’m sure you’ll find someone with at least a few of them.  Best case, driver practice.  Worst case, you get some good team-building._
