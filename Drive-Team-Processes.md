@@ -18,6 +18,7 @@ The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROB
   * changing the bandwidth utilization (e.g. camera resolution, frame rate, etc.)
   * changing a battery
   * charging pneumatics
+
 While the TECHNICIAN may be the primary technical member of the DRIVE TEAM, all members of the DRIVE TEAM are encouraged to have knowledge of the basic functionality of the ROBOT, such as the location and operation of the main circuit breaker, connecting and resetting joysticks or gamepads from the OPERATOR CONSOLE, and removing the ROBOT from the FIELD.
 
 During the pre-season, a robot drive team is formed and trained to make sure they are ready to compete. Team Ronin uses a joysticks and a button board to run their robot, so the DRIVE TEAM must be able to communicate with each other using a minimum of words.
