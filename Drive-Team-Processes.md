@@ -88,6 +88,8 @@ _Of course, I’m not here to sell you things, but you might not have to buy a s
 
 ## Driving Drills and Practice
 
+Driving practice is intended to give the drive team direct, hands on experience with the robot and to get good at it.
+
 ### Drive between field positions
 With single robot and simulated field, practice driving to get feel for speed and maneuverability of robot. This could be as simple and starting and stopping on a line. Use feedback to modify robot and/or game strategies. Also exercise autonomous to feedback to software team.
 
