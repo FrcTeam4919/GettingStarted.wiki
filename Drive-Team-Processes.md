@@ -1,12 +1,12 @@
 # Drive Team Skill Building
 A DRIVE TEAM is a set of up to 5 people responsible for team performance for a specific MATCH in and FRC competition. There are 4 specific roles on a DRIVE TEAM. Only 1 of the 5 DRIVE TEAM members is permitted to be a non-STUDENT. The DRIVe TEAM roles are:
-| Role | Description | Max/DRIVETEAM | Criteria | 
+
+| Role | Description | Max/DRIVE TEAM | Criteria | 
+| --- | --- | --- | --- |
 | COACH | a guide or advisor | 1 | any team member, must wear “COACH” button | 
 | DRIVER | an operator and controller of the ROBOT | 3 | STUDENT, must wear a “DRIVE TEAM” button |
 | HUMAN PLAYER | a game piece manager | Game Dependent | Game Dependent |
-| TECHNICIAN | a resource for ROBOT troubleshooting, setup, and removal from the FIELD | 1 | any team member,
-must wear “TECHNICIAN” button    |
-
+| TECHNICIAN | a resource for ROBOT troubleshooting, setup, and removal from the FIELD | 1 | any team member, must wear “TECHNICIAN” button |
 
 
 During the pre-season, a robot drive team is formed and trained to make sure they are ready to compete. Team Ronin uses a joysticks and a button board to run their robot, so the DRIVE TEAM must be able to communicate with each other using a minimum of words.
