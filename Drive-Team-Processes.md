@@ -1,6 +1,20 @@
-# Driver Team Skill Building
+# Drive Team Skill Building
+A DRIVE TEAM is a set of up to 5 people responsible for team performance for a specific MATCH in and FRC competition. There are 4 specific roles on a DRIVE TEAM. Only 1 of the 5 DRIVE TEAM members is permitted to be a non-STUDENT. The DRIVe TEAM roles are:
+| Role | Description | Max/DRIVETEAM | Criteria | 
+| COACH | a guide or advisor | 1 | any team member, must wear “COACH” button | 
+| DRIVER | an operator and controller of the ROBOT | 3 | STUDENT, must wear a “DRIVE TEAM” button |
+| HUMAN PLAYER | a game piece manager | Game Dependent | Game Dependent |
+| TECHNICIAN | a resource for ROBOT troubleshooting, setup, and removal from the FIELD | 1 | any team member,
+must wear “TECHNICIAN” button    |
 
-Form a robot drive team and make sure they are ready to compete. Most teams use two joysticks to run their robot, so the student operators must be able to communicate with each other using a minimum of words. The drive coach can be a student or adult but cannot score for the team. This person relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary.
+
+
+During the pre-season, a robot drive team is formed and trained to make sure they are ready to compete. Team Ronin uses a joysticks and a button board to run their robot, so the DRIVE TEAM must be able to communicate with each other using a minimum of words.
+
+
+This person relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary.
+
+
 
 ## Teamwork Skills
   * Roles and Responsibilities of individual team member and team
@@ -59,3 +73,6 @@ Form a robot drive team and make sure they are ready to compete. Most teams use 
   * https://blog.thebluealliance.com/2016/01/08/keys-to-a-successful-drive-team-an-interview-with-travis-covington/
   * http://team2168.org/images/stories/OrganizationDocuments/Driver%20Training_8.22.11.pdf
   * https://www.youtube.com/watch?v=Yj9cS4-OFXk
+  * https://media.team254.com/2014/02/Team_254_FRC_Driver_Selection_Criteria-2013-2014.pdf
+  * https://www.applepirobotics.org/files/Apple_Pi_Robotics_Handbook_10_5_12_Final.pdf
+
