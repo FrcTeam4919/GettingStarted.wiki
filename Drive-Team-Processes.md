@@ -1,4 +1,4 @@
-# Drive Team Skill Building
+# Building a Drive Team
 A DRIVE TEAM is a set of up to 5 people responsible for team performance for a specific MATCH in and FRC competition. There are 4 specific roles on a DRIVE TEAM. Only 1 of the 5 DRIVE TEAM members is permitted to be a non-STUDENT. The DRIVe TEAM roles are:
 
 | Role | Description | Max/DRIVE TEAM | Criteria | 
@@ -15,13 +15,27 @@ During the pre-season, a robot drive team is formed and trained to make sure the
   * Working as a team
   * Working with other teams
 
-The COACH relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary.
+The COACH relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary. The COACH is best used to facilitate cooperation between the three teams on the alliance. 
  
-The DRIVERS are responsible for controlling the robot. The main DRIVER controls the movement of the robot around the field. as well as the shooter. The operator DRIVER controls any game element features of the robot, such as arms or elevators. A shooter may be controlled by the main or operator DRIVER. These students work together to score as many points as possible.
+The DRIVERS are responsible for controlling the robot. The base DRIVER controls the movement of the robot around the field. as well as the shooter. The operator DRIVER controls any game element features of the robot, such as arms or elevators. A shooter may be controlled by the main or operator DRIVER. These students work together to score as many points as possible. 
 
 The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROBOT connectivity, OPERATOR CONSOLE troubleshooting, and post-MATCH removal of the ROBOT. See below for some pre-MATCH responsibilities for the TECHNICIAN. 
 
 The HUMAN PLAYER manipulates game pieces throughout the match. The role of the human player is specific to each game. For example, a human player may enter pieces into the field through a designated station.
+
+### Team Building Exercise
+Some team building computer games from https://blog.thebluealliance.com/2018/02/12/how-to-train-your-driveteam/:
+_Given the theme of this year’s game, I think it only appropriate to bring to light the video game theory of driver training.  Fast paced, multiplayer, teamwork based games can be invaluable to driver skills and reaction time, below, a short list._
+
+  _* [Lovers in a Dangerous Spacetime](http://store.steampowered.com/app/252110/Lovers_in_a_Dangerous_Spacetime/) – Fast paced multi-player with delicate reaction times.  You rely heavily on your teammates._
+
+  _* [Overcooked](http://store.steampowered.com/app/448510/Overcooked/) – Time management based, multi-player cooking game.  Not as easy as it seems, has bested many._
+
+  _* [Keep Talking and Nobody Explodes ](http://store.steampowered.com/app/341800/Keep_Talking_and_Nobody_Explodes/)– Two player bomb defusal game, heavy leanings on communication and teamwork.  Easy to see how people improve over time._
+
+  _* [Super Meat Boy](http://store.steampowered.com/app/40800/Super_Meat_Boy/) – While this may seem like just an action platformer, the difficulty ramp and retro visuals make it both an easily addictive play, and good training.  I’ve lost more time than I can count at basic levels in this game…_
+
+_Of course, I’m not here to sell you things, but you might not have to buy a single thing.  Ask your students / teammates and I’m sure you’ll find someone with at least a few of them.  Best case, driver practice.  Worst case, you get some good team-building._
 
 ## Driving Skills
 Before you even get into game-specific drills, the driver and operator need to be extremely comfortable with the controls. Ideally these buttons/joysticks are not changing. Any time spent on the controls is valuable, regardless of what drivers are doing.
@@ -33,8 +47,12 @@ Basic Skills to practice:
 
 
 ### Maintaining Situational Awareness 
+The DRIVERS typically pay close attention to the robot and sometimes may not have great whole field situational awareness.  The COACH tries to help in those instances, but ideally the COACH is ensuring the alliance is executing the strategy.  Sometimes that requires standing behind one of your partners to ensure they are executing the strategy to the agreed upon plan, other times you can bounce around and pay more attention to the robot(s). Ideally though, the DRIVERS have enough practice and are comfortable enough with the robot that individual robot actions do not need to be watched.  In the last few years I cannot recall watching the robot that closely unless there was a mechanical or electrical issue that we were trying to diagnose through the glass. 
 
 ### Knowing the Rules
+
+****􏱃􏰘􏰎􏰔􏰱 􏰐􏰎􏰐􏰈􏰎􏰔 􏰇􏰲 􏰉􏰣􏰎 􏰰􏰔􏰊􏰘􏰎 􏰉􏰎􏰏􏰐 􏰊􏰌 􏰎􏰸􏰯􏰎􏰋􏰉􏰎􏰰 􏰉􏰇 􏰠􏰕􏰇􏰞 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰋􏰇􏰐􏰯􏰛􏰎􏰉􏰎􏰛􏰱􏰧 􏰅􏰯􏰎􏰋􏰊􏰲􏰊􏰋 􏰲􏰇􏰋􏰚􏰌 􏰇􏰕 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰰􏰊􏰔􏰎􏰋􏰉􏰛􏰱 􏰯􏰎􏰔􏰉􏰏􏰊􏰕􏰊􏰕􏰖 􏰉􏰇 􏰱􏰇􏰚􏰔 􏰔􏰇􏰛􏰎􏰳 􏰊􏰌 􏰏􏰈􏰌􏰇􏰛􏰚􏰉􏰎􏰛􏰱 􏰋􏰔􏰊􏰉􏰊􏰋􏰏􏰛 􏰉􏰇 􏰱􏰇􏰚􏰔 􏰯􏰎􏰔􏰲􏰇􏰔􏰐􏰏􏰕􏰋􏰎 􏰇􏰕 􏰏􏰕􏰰 􏰇􏰲􏰲 􏰉􏰣􏰎 􏰲􏰊􏰎􏰛􏰰􏰧 􏰆􏰣􏰎 􏰰􏰔􏰊􏰘􏰎 􏰉􏰎􏰏􏰐 􏰏􏰌 􏰏 􏰞􏰣􏰇􏰛􏰎 􏰐􏰚􏰌􏰉 􏰌􏰉􏰔􏰊􏰘􏰎 􏰉􏰇 􏰈􏰎 􏰯􏰎􏰔􏰲􏰎􏰋􏰉 􏰊􏰕 􏰉􏰣􏰎􏰊􏰔 􏰚􏰕􏰰􏰎􏰔􏰌􏰉􏰏􏰕􏰰􏰊􏰕􏰖 􏰏􏰕􏰰 􏰏􏰯􏰯􏰛􏰊􏰋􏰏􏰉􏰊􏰇􏰕 􏰇􏰲 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰉􏰇 􏰏􏰘􏰇􏰊􏰰 􏰯􏰎􏰕􏰏􏰛􏰉􏰊􏰎􏰌􏰳 􏰞􏰣􏰊􏰋􏰣 􏰞􏰇􏰚􏰛􏰰 􏰛􏰇􏰞􏰎􏰔 􏰈􏰇􏰉􏰣 􏰇􏰚􏰔 􏰌􏰋􏰇􏰔􏰎 􏰊􏰕 􏰉􏰣􏰎 􏰐􏰏􏰉􏰋􏰣 􏰏􏰕􏰰 􏰇􏰚􏰔 􏰔􏰎􏰯􏰚􏰉􏰏􏰉􏰊􏰇􏰕 􏰏􏰌 􏰏 􏰋􏰇􏰛􏰛􏰎􏰋􏰉􏰊􏰘􏰎 􏰉􏰎􏰏􏰐􏰧****
+****􏰙􏰏􏰕􏰱􏰳 􏰐􏰏􏰕􏰱􏰳 􏰐􏰏􏰉􏰋􏰣􏰎􏰌􏰳 􏰔􏰎􏰖􏰊􏰇􏰕􏰏􏰛􏰌􏰳 􏰏􏰕􏰰 􏰊􏰕 􏰌􏰇􏰐􏰎 􏰋􏰏􏰌􏰎􏰌 􏰋􏰣􏰏􏰐􏰯􏰊􏰇􏰕􏰌􏰣􏰊􏰯􏰌 􏰣􏰏􏰘􏰎 􏰈􏰎􏰎􏰕 􏰰􏰎􏰋􏰊􏰰􏰎􏰰 􏰈􏰱 􏰇􏰕􏰎 􏰐􏰎􏰔􏰎 􏰯􏰎􏰕􏰏􏰛􏰉􏰱􏰧 􏰃􏰌 􏰊􏰉 􏰱􏰇􏰚􏰔 􏰔􏰎􏰌􏰯􏰇􏰕􏰌􏰊􏰈􏰊􏰛􏰊􏰉􏰱 􏰏􏰕􏰰 􏰱􏰇􏰚 􏰇􏰞􏰎 􏰊􏰉 􏰉􏰇 􏰉􏰣􏰎 􏰔􏰎􏰌􏰉 􏰇􏰲 􏰉􏰣􏰎 􏰉􏰎􏰏􏰐 􏰉􏰇 􏰠􏰕􏰇􏰞 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰇􏰲 􏰉􏰣􏰎 􏰖􏰏􏰐􏰎􏰧 􏰃􏰉 􏰌􏰣􏰇􏰚􏰛􏰰 􏰈􏰎 􏰌􏰎􏰋􏰇􏰕􏰰 􏰕􏰏􏰉􏰚􏰔􏰎 􏰞􏰣􏰎􏰕 􏰱􏰇􏰚􏰴􏰔􏰎 􏰇􏰕 􏰉􏰣􏰎 􏰋􏰇􏰐􏰯􏰎􏰉􏰊􏰉􏰊􏰇􏰕 􏰲􏰊􏰎􏰛􏰰􏰳 􏰉􏰇 􏰠􏰕􏰇􏰞 􏰉􏰣􏰎 􏰲􏰊􏰎􏰛􏰰􏰧 􏰃􏰕 􏰌􏰇􏰐􏰎 􏰋􏰏􏰌􏰎􏰌 􏰱􏰇􏰚􏰔 􏰯􏰎􏰔􏰋􏰎􏰯􏰉􏰊􏰇􏰕 􏰇􏰲 􏰰􏰊􏰌􏰉􏰏􏰕􏰋􏰎 􏰊􏰌 􏰇􏰕􏰛􏰱 􏰉􏰣􏰊􏰕􏰖 􏰈􏰎􏰉􏰞􏰎􏰎􏰕 􏰱􏰇􏰚 􏰏􏰕􏰰 􏰏 􏰖􏰏􏰐􏰎 􏰋􏰣􏰏􏰕􏰖􏰊􏰕􏰖 􏰯􏰎􏰕􏰏􏰛􏰉􏰱􏰧 􏰃􏰲 􏰉􏰣􏰎 􏰰􏰔􏰊􏰘􏰎􏰔 􏰋􏰇􏰏􏰋􏰣 􏰊􏰌 􏰉􏰏􏰛􏰠􏰊􏰕􏰖 􏰏􏰈􏰇􏰚􏰉 􏰉􏰣􏰎 􏰖􏰏􏰐􏰎 􏰔􏰚􏰛􏰎􏰌 􏰰􏰚􏰔􏰊􏰕􏰖 􏰯􏰔􏰏􏰋􏰉􏰊􏰋􏰎 􏰏􏰕􏰰 􏰊􏰉 􏰊􏰌 􏰉􏰣􏰎 􏰲􏰊􏰔􏰌􏰉 􏰉􏰊􏰐􏰎 􏰱􏰇􏰚 􏰏􏰔􏰎 􏰣􏰎􏰏􏰔􏰊􏰕􏰖 􏰏􏰈􏰇􏰚􏰉 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰊􏰕 􏰰􏰊􏰌􏰋􏰚􏰌􏰌􏰊􏰇􏰕􏰳 􏰉􏰣􏰏􏰕 􏰱􏰇􏰚 􏰏􏰔􏰎 􏰛􏰎􏰉􏰉􏰊􏰕􏰖 􏰉􏰣􏰎 􏰔􏰎􏰌􏰉 􏰇􏰲 􏰱􏰇􏰚􏰔 􏰉􏰎􏰏􏰐 􏰰􏰇􏰞􏰕􏰧 􏰆􏰣􏰊􏰌 􏰋􏰏􏰔􏰔􏰊􏰎􏰌 􏰉􏰇 􏰋􏰇􏰐􏰯􏰎􏰉􏰊􏰉􏰊􏰇􏰕􏰧 􏱄􏰇􏰇􏰰 􏰉􏰎􏰏􏰐􏰌 􏰞􏰊􏰉􏰣 􏰏 􏰖􏰇􏰇􏰰 􏰌􏰋􏰇􏰚􏰉􏰊􏰕􏰖 􏰌􏰱􏰌􏰉􏰎􏰐 􏰞􏰊􏰛􏰛 􏰉􏰏􏰠􏰎 􏰕􏰇􏰉􏰎 􏰇􏰲 􏰔􏰚􏰛􏰎 􏰘􏰊􏰇􏰛􏰏􏰉􏰊􏰇􏰕􏰌 􏰈􏰱 􏰇􏰉􏰣􏰎􏰔 􏰉􏰎􏰏􏰐􏰌􏰳 􏰰􏰚􏰔􏰊􏰕􏰖 􏰯􏰛􏰏􏰱 􏰇􏰕 􏰉􏰣􏰎 􏰲􏰊􏰎􏰛􏰰􏰧 􏰃􏰕 􏰌􏰇􏰐􏰎 􏰋􏰏􏰌􏰎􏰌 􏰉􏰣􏰎 􏰕􏰚􏰐􏰈􏰎􏰔 􏰏􏰕􏰰 􏰉􏰱􏰯􏰎 􏰇􏰲 􏰯􏰎􏰕􏰏􏰛􏰉􏰊􏰎􏰌 􏰱􏰇􏰚􏰔 􏰉􏰎􏰏􏰐 􏰏􏰋􏰷􏰚􏰊􏰔􏰎􏰌 􏰞􏰊􏰛􏰛 􏰲􏰏􏰋􏰉􏰇􏰔 􏰊􏰕􏰉􏰇 􏰞􏰣􏰎􏰉􏰣􏰎􏰔 􏰇􏰔 􏰕􏰇􏰉 􏰱􏰇􏰚􏰔 􏰉􏰎􏰏􏰐 􏰖􏰎􏰉􏰌 􏰌􏰎􏰛􏰎􏰋􏰉􏰎􏰰 􏰊􏰕􏰉􏰇 􏰏􏰕 􏰎􏰛􏰊􏰐􏰊􏰕􏰏􏰉􏰊􏰇􏰕 􏰏􏰛􏰛􏰊􏰏􏰕􏰋􏰎􏰧 􏰅􏰚􏰯􏰯􏰇􏰔􏰉 􏰱􏰇􏰚􏰔 􏰉􏰎􏰏􏰐􏰳 􏰌􏰚􏰯􏰯􏰇􏰔􏰉 􏰱􏰇􏰚􏰔 􏰌􏰚􏰋􏰋􏰎􏰌􏰌􏰳 􏰏􏰕􏰰 􏰠􏰕􏰇􏰞 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌􏰧****
 
 ### Offensive
 
@@ -64,27 +82,13 @@ Joystick/Button board
 
 #### Power Issues
 
-### Drive Base Types
 # Drive team practice
 Boil the game and your robot down to anything you could do in a match. The COACH, with the DRIVE team, should figure out specific paths/plays that they can run through with their drive team. 
   * Mock matches-ideal match, average match, worst case scenario matches (think about anything that could go wrong like an encoder getting unplugged or mechanism failure)
   * Mock matches/runs with defense
   * Mock matches/runs with other teams (if possible, on a full field/with teams you’ll be competing with)
 
-## Teamwork Practice
-Some team building computer games from https://blog.thebluealliance.com/2018/02/12/how-to-train-your-driveteam/:
-_Given the theme of this year’s game, I think it only appropriate to bring to light the video game theory of driver training.  Fast paced, multiplayer, teamwork based games can be invaluable to driver skills and reaction time, below, a short list._
-
-  _* [Lovers in a Dangerous Spacetime](http://store.steampowered.com/app/252110/Lovers_in_a_Dangerous_Spacetime/) – Fast paced multi-player with delicate reaction times.  You rely heavily on your teammates._
-
-  _* [Overcooked](http://store.steampowered.com/app/448510/Overcooked/) – Time management based, multi-player cooking game.  Not as easy as it seems, has bested many._
-
-  _* [Keep Talking and Nobody Explodes ](http://store.steampowered.com/app/341800/Keep_Talking_and_Nobody_Explodes/)– Two player bomb defusal game, heavy leanings on communication and teamwork.  Easy to see how people improve over time._
-
-  _* [Super Meat Boy](http://store.steampowered.com/app/40800/Super_Meat_Boy/) – While this may seem like just an action platformer, the difficulty ramp and retro visuals make it both an easily addictive play, and good training.  I’ve lost more time than I can count at basic levels in this game…_
-
-_Of course, I’m not here to sell you things, but you might not have to buy a single thing.  Ask your students / teammates and I’m sure you’ll find someone with at least a few of them.  Best case, driver practice.  Worst case, you get some good team-building._
-
+Ideally, game strategies are usually determined and practiced at before the competition.  Discussions are had regarding which strategy makes the most sense and how it might change on the fly.  
 
 ## Driving Drills and Practice
 
@@ -94,13 +98,13 @@ Driving practice is intended to give the drive team direct, hands on experience 
 With single robot and simulated field, practice driving to get feel for speed and maneuverability of robot. This could be as simple and starting and stopping on a line. Use feedback to modify robot and/or game strategies. Also exercise autonomous to feedback to software team.
 
 ### Mock Match
-With single robot, practice scoring with timed match and simulated field. Exercise specific paths/plays that might occur when employing  strategies in different scenarios:
+With single robot, practice scoring with timed match and simulated field. The DRIVERS know what strategy to execute well before the match and can coordinate that themselves with the other alliance partners and then can ideally execute it without the coach. Exercise specific paths/plays that might occur when employing  strategies in different scenarios:
    * ideal match, 
    * average match,
    * worst case scenario matches
 
 ### Simulated Competition Practice
-With two robots, practice a timed match on simulated field. Exercise specific paths/plays that might occur when 2nd robot acts as defense.
+With two robots, practice a timed match on simulated field with mock game elements. Exercise specific paths/plays that might occur when 2nd robot acts as defense. The idea is to try to make sure the drivers understand the physics/dynamics of game play and game element interaction. 
 
 ### Team v Team scrimmage
    * Mock match with other teams (if possible)
