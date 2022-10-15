@@ -8,13 +8,19 @@ A DRIVE TEAM is a set of up to 5 people responsible for team performance for a s
 | HUMAN PLAYER | a game piece manager | Game Dependent | Game Dependent |
 | TECHNICIAN | a resource for ROBOT troubleshooting, setup, and removal from the FIELD | 1 | any team member, must wear “TECHNICIAN” button |
 
+The COACH relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary.
+
+The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROBOT connectivity, OPERATOR CONSOLE troubleshooting, and post- MATCH removal of the ROBOT. Some pre-MATCH responsibilities for the TECHNICIAN may include, but are not limited to:
+  * location of the ROBOT radio, its power connection, and understanding of its indicator lights
+  * location of the roboRIO and understanding of its indicator lights
+  * username and password for the OPERATOR CONSOLE
+  * restarting the Driver Station and Dashboard software on the OPERATORCONSOLE
+  * changing the bandwidth utilization (e.g. camera resolution, frame rate, etc.)
+  * changing a battery
+  * charging pneumatics
+While the TECHNICIAN may be the primary technical member of the DRIVE TEAM, all members of the DRIVE TEAM are encouraged to have knowledge of the basic functionality of the ROBOT, such as the location and operation of the main circuit breaker, connecting and resetting joysticks or gamepads from the OPERATOR CONSOLE, and removing the ROBOT from the FIELD.
 
 During the pre-season, a robot drive team is formed and trained to make sure they are ready to compete. Team Ronin uses a joysticks and a button board to run their robot, so the DRIVE TEAM must be able to communicate with each other using a minimum of words.
-
-
-This person relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary.
-
-
 
 ## Teamwork Skills
   * Roles and Responsibilities of individual team member and team
