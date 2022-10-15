@@ -5,7 +5,7 @@ A DRIVE TEAM is a set of up to 5 people responsible for team performance for a s
 | --- | --- | --- | --- |
 | COACH | a guide or advisor | 1 | any team member, must wear “COACH” button | 
 | DRIVER | an operator and controller of the ROBOT | 3 | STUDENT, must wear a “DRIVE TEAM” button |
-| HUMAN PLAYER | a game piece manager | Game Dependent | Game Dependent |
+| HUMAN PLAYER | manipulate game piece | Game Dependent | Game Dependent |
 | TECHNICIAN | a resource for ROBOT troubleshooting, setup, and removal from the FIELD | 1 | any team member, must wear “TECHNICIAN” button |
 
 During the pre-season, a robot drive team is formed and trained to make sure they are ready to compete. Team Ronin uses a joysticks and a button board to run their robot, so the DRIVE TEAM must be able to communicate with each other using a minimum of words.
@@ -16,6 +16,8 @@ During the pre-season, a robot drive team is formed and trained to make sure the
   * Working with other teams
 
 The COACH relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary.
+ 
+The DRIVERS are responsible for controlling the robot. The main DRIVER controls the movement of the robot around the field. as well as the shooter. The operator DRIVER controls any game element features of the robot, such as arms or elevators. A shooter may be controlled by the main or operator DRIVER. These students work together to score as many points as possible.
 
 The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROBOT connectivity, OPERATOR CONSOLE troubleshooting, and post- MATCH removal of the ROBOT. Some pre-MATCH responsibilities for the TECHNICIAN may include, but are not limited to:
   * location of the ROBOT radio, its power connection, and understanding of its indicator lights
@@ -27,6 +29,8 @@ The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROB
   * charging pneumatics
 
 While the TECHNICIAN may be the primary technical member of the DRIVE TEAM, all members of the DRIVE TEAM are encouraged to have knowledge of the basic functionality of the ROBOT, such as the location and operation of the main circuit breaker, connecting and resetting joysticks or gamepads from the OPERATOR CONSOLE, and removing the ROBOT from the FIELD.
+
+The HUMAN PLAYER manipulates game pieces throughout the match. The role of the human player is specific to each game. For example, a human player may enter pieces into the field through a designated station.
 
 ## Driving Skills
   * Turning the Robot
