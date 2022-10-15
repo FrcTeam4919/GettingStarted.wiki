@@ -10,18 +10,18 @@ A DRIVE TEAM is a set of up to 5 people responsible for team performance for a s
 
 During the pre-season, a robot drive team is formed and trained to make sure they are ready to compete. Team Ronin uses a joysticks and a button board to run their robot, so the DRIVE TEAM must be able to communicate with each other using a minimum of words.
 
-## Teamwork Skills
-  * Roles and Responsibilities of individual team member and team
-  * Working as a team
-  * Working with other teams
+## Team Roles
 
 The COACH relays referee information, assists the team in predetermined strategies, or calls strategy changes when necessary. The COACH is best used to facilitate cooperation between the three teams on the alliance. 
  
-The DRIVERS are responsible for controlling the robot. The base DRIVER controls the movement of the robot around the field. as well as the shooter. The operator DRIVER controls any game element features of the robot, such as arms or elevators. A shooter may be controlled by the main or operator DRIVER. These students work together to score as many points as possible. 
+The DRIVERS are responsible for controlling the robot. The base DRIVER controls the movement of the robot around the field. as well as the shooter. The operator DRIVER controls any game element features of the robot, such as arms or elevators. A shooter may be controlled by the main or operator DRIVER. Communication between these students and working together is crucial to score as many points as possible. 
 
 The TECHNICIAN provides teams with a technical resource for pre-MATCH setup, ROBOT connectivity, OPERATOR CONSOLE troubleshooting, and post-MATCH removal of the ROBOT. See below for some pre-MATCH responsibilities for the TECHNICIAN. 
 
 The HUMAN PLAYER manipulates game pieces throughout the match. The role of the human player is specific to each game. For example, a human player may enter pieces into the field through a designated station.
+
+### Note on Scouting
+The COACH must work with the scouting team to develop a strategy that all team on the alliance can perform. The Scouting information is **critical to match performance**. 
 
 ### Team Building Exercise
 Some team building computer games from https://blog.thebluealliance.com/2018/02/12/how-to-train-your-driveteam/:
@@ -50,9 +50,6 @@ Basic Skills to practice:
 The DRIVERS typically pay close attention to the robot and sometimes may not have great whole field situational awareness.  The COACH tries to help in those instances, but ideally the COACH is ensuring the alliance is executing the strategy.  Sometimes that requires standing behind one of your partners to ensure they are executing the strategy to the agreed upon plan, other times you can bounce around and pay more attention to the robot(s). Ideally though, the DRIVERS have enough practice and are comfortable enough with the robot that individual robot actions do not need to be watched.  In the last few years I cannot recall watching the robot that closely unless there was a mechanical or electrical issue that we were trying to diagnose through the glass. 
 
 ### Knowing the Rules
-
-****􏱃􏰘􏰎􏰔􏰱 􏰐􏰎􏰐􏰈􏰎􏰔 􏰇􏰲 􏰉􏰣􏰎 􏰰􏰔􏰊􏰘􏰎 􏰉􏰎􏰏􏰐 􏰊􏰌 􏰎􏰸􏰯􏰎􏰋􏰉􏰎􏰰 􏰉􏰇 􏰠􏰕􏰇􏰞 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰋􏰇􏰐􏰯􏰛􏰎􏰉􏰎􏰛􏰱􏰧 􏰅􏰯􏰎􏰋􏰊􏰲􏰊􏰋 􏰲􏰇􏰋􏰚􏰌 􏰇􏰕 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰰􏰊􏰔􏰎􏰋􏰉􏰛􏰱 􏰯􏰎􏰔􏰉􏰏􏰊􏰕􏰊􏰕􏰖 􏰉􏰇 􏰱􏰇􏰚􏰔 􏰔􏰇􏰛􏰎􏰳 􏰊􏰌 􏰏􏰈􏰌􏰇􏰛􏰚􏰉􏰎􏰛􏰱 􏰋􏰔􏰊􏰉􏰊􏰋􏰏􏰛 􏰉􏰇 􏰱􏰇􏰚􏰔 􏰯􏰎􏰔􏰲􏰇􏰔􏰐􏰏􏰕􏰋􏰎 􏰇􏰕 􏰏􏰕􏰰 􏰇􏰲􏰲 􏰉􏰣􏰎 􏰲􏰊􏰎􏰛􏰰􏰧 􏰆􏰣􏰎 􏰰􏰔􏰊􏰘􏰎 􏰉􏰎􏰏􏰐 􏰏􏰌 􏰏 􏰞􏰣􏰇􏰛􏰎 􏰐􏰚􏰌􏰉 􏰌􏰉􏰔􏰊􏰘􏰎 􏰉􏰇 􏰈􏰎 􏰯􏰎􏰔􏰲􏰎􏰋􏰉 􏰊􏰕 􏰉􏰣􏰎􏰊􏰔 􏰚􏰕􏰰􏰎􏰔􏰌􏰉􏰏􏰕􏰰􏰊􏰕􏰖 􏰏􏰕􏰰 􏰏􏰯􏰯􏰛􏰊􏰋􏰏􏰉􏰊􏰇􏰕 􏰇􏰲 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰉􏰇 􏰏􏰘􏰇􏰊􏰰 􏰯􏰎􏰕􏰏􏰛􏰉􏰊􏰎􏰌􏰳 􏰞􏰣􏰊􏰋􏰣 􏰞􏰇􏰚􏰛􏰰 􏰛􏰇􏰞􏰎􏰔 􏰈􏰇􏰉􏰣 􏰇􏰚􏰔 􏰌􏰋􏰇􏰔􏰎 􏰊􏰕 􏰉􏰣􏰎 􏰐􏰏􏰉􏰋􏰣 􏰏􏰕􏰰 􏰇􏰚􏰔 􏰔􏰎􏰯􏰚􏰉􏰏􏰉􏰊􏰇􏰕 􏰏􏰌 􏰏 􏰋􏰇􏰛􏰛􏰎􏰋􏰉􏰊􏰘􏰎 􏰉􏰎􏰏􏰐􏰧****
-****􏰙􏰏􏰕􏰱􏰳 􏰐􏰏􏰕􏰱􏰳 􏰐􏰏􏰉􏰋􏰣􏰎􏰌􏰳 􏰔􏰎􏰖􏰊􏰇􏰕􏰏􏰛􏰌􏰳 􏰏􏰕􏰰 􏰊􏰕 􏰌􏰇􏰐􏰎 􏰋􏰏􏰌􏰎􏰌 􏰋􏰣􏰏􏰐􏰯􏰊􏰇􏰕􏰌􏰣􏰊􏰯􏰌 􏰣􏰏􏰘􏰎 􏰈􏰎􏰎􏰕 􏰰􏰎􏰋􏰊􏰰􏰎􏰰 􏰈􏰱 􏰇􏰕􏰎 􏰐􏰎􏰔􏰎 􏰯􏰎􏰕􏰏􏰛􏰉􏰱􏰧 􏰃􏰌 􏰊􏰉 􏰱􏰇􏰚􏰔 􏰔􏰎􏰌􏰯􏰇􏰕􏰌􏰊􏰈􏰊􏰛􏰊􏰉􏰱 􏰏􏰕􏰰 􏰱􏰇􏰚 􏰇􏰞􏰎 􏰊􏰉 􏰉􏰇 􏰉􏰣􏰎 􏰔􏰎􏰌􏰉 􏰇􏰲 􏰉􏰣􏰎 􏰉􏰎􏰏􏰐 􏰉􏰇 􏰠􏰕􏰇􏰞 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰇􏰲 􏰉􏰣􏰎 􏰖􏰏􏰐􏰎􏰧 􏰃􏰉 􏰌􏰣􏰇􏰚􏰛􏰰 􏰈􏰎 􏰌􏰎􏰋􏰇􏰕􏰰 􏰕􏰏􏰉􏰚􏰔􏰎 􏰞􏰣􏰎􏰕 􏰱􏰇􏰚􏰴􏰔􏰎 􏰇􏰕 􏰉􏰣􏰎 􏰋􏰇􏰐􏰯􏰎􏰉􏰊􏰉􏰊􏰇􏰕 􏰲􏰊􏰎􏰛􏰰􏰳 􏰉􏰇 􏰠􏰕􏰇􏰞 􏰉􏰣􏰎 􏰲􏰊􏰎􏰛􏰰􏰧 􏰃􏰕 􏰌􏰇􏰐􏰎 􏰋􏰏􏰌􏰎􏰌 􏰱􏰇􏰚􏰔 􏰯􏰎􏰔􏰋􏰎􏰯􏰉􏰊􏰇􏰕 􏰇􏰲 􏰰􏰊􏰌􏰉􏰏􏰕􏰋􏰎 􏰊􏰌 􏰇􏰕􏰛􏰱 􏰉􏰣􏰊􏰕􏰖 􏰈􏰎􏰉􏰞􏰎􏰎􏰕 􏰱􏰇􏰚 􏰏􏰕􏰰 􏰏 􏰖􏰏􏰐􏰎 􏰋􏰣􏰏􏰕􏰖􏰊􏰕􏰖 􏰯􏰎􏰕􏰏􏰛􏰉􏰱􏰧 􏰃􏰲 􏰉􏰣􏰎 􏰰􏰔􏰊􏰘􏰎􏰔 􏰋􏰇􏰏􏰋􏰣 􏰊􏰌 􏰉􏰏􏰛􏰠􏰊􏰕􏰖 􏰏􏰈􏰇􏰚􏰉 􏰉􏰣􏰎 􏰖􏰏􏰐􏰎 􏰔􏰚􏰛􏰎􏰌 􏰰􏰚􏰔􏰊􏰕􏰖 􏰯􏰔􏰏􏰋􏰉􏰊􏰋􏰎 􏰏􏰕􏰰 􏰊􏰉 􏰊􏰌 􏰉􏰣􏰎 􏰲􏰊􏰔􏰌􏰉 􏰉􏰊􏰐􏰎 􏰱􏰇􏰚 􏰏􏰔􏰎 􏰣􏰎􏰏􏰔􏰊􏰕􏰖 􏰏􏰈􏰇􏰚􏰉 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌 􏰊􏰕 􏰰􏰊􏰌􏰋􏰚􏰌􏰌􏰊􏰇􏰕􏰳 􏰉􏰣􏰏􏰕 􏰱􏰇􏰚 􏰏􏰔􏰎 􏰛􏰎􏰉􏰉􏰊􏰕􏰖 􏰉􏰣􏰎 􏰔􏰎􏰌􏰉 􏰇􏰲 􏰱􏰇􏰚􏰔 􏰉􏰎􏰏􏰐 􏰰􏰇􏰞􏰕􏰧 􏰆􏰣􏰊􏰌 􏰋􏰏􏰔􏰔􏰊􏰎􏰌 􏰉􏰇 􏰋􏰇􏰐􏰯􏰎􏰉􏰊􏰉􏰊􏰇􏰕􏰧 􏱄􏰇􏰇􏰰 􏰉􏰎􏰏􏰐􏰌 􏰞􏰊􏰉􏰣 􏰏 􏰖􏰇􏰇􏰰 􏰌􏰋􏰇􏰚􏰉􏰊􏰕􏰖 􏰌􏰱􏰌􏰉􏰎􏰐 􏰞􏰊􏰛􏰛 􏰉􏰏􏰠􏰎 􏰕􏰇􏰉􏰎 􏰇􏰲 􏰔􏰚􏰛􏰎 􏰘􏰊􏰇􏰛􏰏􏰉􏰊􏰇􏰕􏰌 􏰈􏰱 􏰇􏰉􏰣􏰎􏰔 􏰉􏰎􏰏􏰐􏰌􏰳 􏰰􏰚􏰔􏰊􏰕􏰖 􏰯􏰛􏰏􏰱 􏰇􏰕 􏰉􏰣􏰎 􏰲􏰊􏰎􏰛􏰰􏰧 􏰃􏰕 􏰌􏰇􏰐􏰎 􏰋􏰏􏰌􏰎􏰌 􏰉􏰣􏰎 􏰕􏰚􏰐􏰈􏰎􏰔 􏰏􏰕􏰰 􏰉􏰱􏰯􏰎 􏰇􏰲 􏰯􏰎􏰕􏰏􏰛􏰉􏰊􏰎􏰌 􏰱􏰇􏰚􏰔 􏰉􏰎􏰏􏰐 􏰏􏰋􏰷􏰚􏰊􏰔􏰎􏰌 􏰞􏰊􏰛􏰛 􏰲􏰏􏰋􏰉􏰇􏰔 􏰊􏰕􏰉􏰇 􏰞􏰣􏰎􏰉􏰣􏰎􏰔 􏰇􏰔 􏰕􏰇􏰉 􏰱􏰇􏰚􏰔 􏰉􏰎􏰏􏰐 􏰖􏰎􏰉􏰌 􏰌􏰎􏰛􏰎􏰋􏰉􏰎􏰰 􏰊􏰕􏰉􏰇 􏰏􏰕 􏰎􏰛􏰊􏰐􏰊􏰕􏰏􏰉􏰊􏰇􏰕 􏰏􏰛􏰛􏰊􏰏􏰕􏰋􏰎􏰧 􏰅􏰚􏰯􏰯􏰇􏰔􏰉 􏰱􏰇􏰚􏰔 􏰉􏰎􏰏􏰐􏰳 􏰌􏰚􏰯􏰯􏰇􏰔􏰉 􏰱􏰇􏰚􏰔 􏰌􏰚􏰋􏰋􏰎􏰌􏰌􏰳 􏰏􏰕􏰰 􏰠􏰕􏰇􏰞 􏰉􏰣􏰎 􏰔􏰚􏰛􏰎􏰌􏰧****
 
 ### Offensive
 
