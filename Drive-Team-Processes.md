@@ -138,3 +138,4 @@ With two robots, practice a timed match on simulated field. Exercise specific pa
   * https://www.applepirobotics.org/files/Apple_Pi_Robotics_Handbook_10_5_12_Final.pdf
   * https://docs.google.com/document/d/1g8PGNpK7okFYQP9rWxHjtAjz9lWLb1tqSuwuf3f9f5M/edit
   * Roles: https://team102.org/sub-teams/drive/
+  * Example of Good Driving: https://www.youtube.com/watch?v=UR0UElnPDP8&t=1m25s
