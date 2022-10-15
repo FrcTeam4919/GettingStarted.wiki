@@ -30,9 +30,17 @@ Basic Skills to practice:
   * Turning the Robot
   * Positioning the Robot
   * Driving Robot at Speed
+
+
+### Maintaining Situational Awareness 
+
 ### Knowing the Rules
+
 ### Offensive
+
 ### Defensive
+
+
 ## Technical Skills 
 All members of the DRIVE TEAM are encouraged to have knowledge of the basic functionality of the ROBOT, such as the location and operation of the main circuit breaker, connecting and resetting joysticks or gamepads from the OPERATOR CONSOLE, and removing the ROBOT from the FIELD.
 
@@ -46,16 +54,23 @@ Responsibilities for the TECHNICIAN may include, but are not limited to:
   * charging pneumatics
 
 ### Driver Station Software
+
 ### Operator Console
+Joystick/Button board 
+
 ### Troubleshooting the Robot
+
 #### Network Issues
+
 #### Power Issues
+
 ### Drive Base Types
 # Drive team practice
 Boil the game and your robot down to anything you could do in a match. The COACH, with the DRIVE team, should figure out specific paths/plays that they can run through with their drive team. 
   * Mock matches-ideal match, average match, worst case scenario matches (think about anything that could go wrong like an encoder getting unplugged or mechanism failure)
   * Mock matches/runs with defense
   * Mock matches/runs with other teams (if possible, on a full field/with teams you’ll be competing with)
+
 ## Teamwork Practice
 Some team building computer games from https://blog.thebluealliance.com/2018/02/12/how-to-train-your-driveteam/:
 _Given the theme of this year’s game, I think it only appropriate to bring to light the video game theory of driver training.  Fast paced, multiplayer, teamwork based games can be invaluable to driver skills and reaction time, below, a short list._
@@ -70,19 +85,23 @@ _Given the theme of this year’s game, I think it only appropriate to bring to 
 
 _Of course, I’m not here to sell you things, but you might not have to buy a single thing.  Ask your students / teammates and I’m sure you’ll find someone with at least a few of them.  Best case, driver practice.  Worst case, you get some good team-building._
 
+
 ## Driving Drills and Practice
+
 ### Drive between field positions
 With single robot and simulated field, practice driving to get feel for speed and maneuverability of robot. Use feedback to modify robot and/or game strategies. Also exercise autonomous to feedback to software team.
+
 ### Mock Match
 With single robot, practice scoring with timed match and simulated field. Exercise specific paths/plays that might occur when employing  strategies in different scenarios:
    * ideal match, 
    * average match,
    * worst case scenario matches
+
 ### Simulated Competition Practice
 With two robots, practice a timed match on simulated field. Exercise specific paths/plays that might occur when 2nd robot acts as defense.
+
 ### Team v Team scrimmage
    * Mock match with other teams (if possible)
-### Maintaining Situational Awareness 
 
 ## Practice Areas
   * Driveway 
