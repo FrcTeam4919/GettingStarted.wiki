@@ -1,1 +1,1 @@
-Recruit a scouting team and have them develop/create a table/worksheet that will help track other participating teams’ strengths and weaknesses. This is especially useful for knowing opponent capabilities and choosing complementary alliance partners when your team makes it into the final rounds.
+The scouting team will develop/create a table/worksheet that will help track other participating teams’ strengths and weaknesses. This is especially useful for knowing opponent capabilities and choosing complementary alliance partners when your team makes it into the final rounds.
