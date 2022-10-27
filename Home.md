@@ -31,7 +31,7 @@ The controls team will be assembling the roboRIO, the motors, the sensors, the b
 At the start of the build season, the first task for the electrical team is to wire the system together following this guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/how-to-wire-a-robot.html.
 [Team 4949 Control Systems Overview](https://github.com/FrcTeam4919/GettingStarted/blob/master/FRC%20Control%20System%20Introduction.pdf)
 
-## Build Teams Safety
+## Build Safety
 * http://www.firstinspires.org/resource-library/frc/safety-manual
 * Machine Shop Safety PDF Library from Harvard: https://www.ehs.harvard.edu/programs/machine-shop-safety
 
