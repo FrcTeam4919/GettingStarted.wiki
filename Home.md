@@ -19,7 +19,7 @@ Importantly when getting started with Team Ronin is getting a GitHub account to 
 
 
 # Build Teams
-## The Mechanical Team
+## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
 Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements.
 
 ## The Software Team
