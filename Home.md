@@ -9,14 +9,24 @@ FIRST has an excellent resources at http://docs.wpilib.org. **All** team members
 ## The GitHub Repository
 Importantly when getting started with Team Ronin is getting a GitHub account to contribute to documenting the Robot. We use GitHub to document the design, build and code of the robot each year. Sign up at https://github.com/signup, you will need to enter your e-mail address, create a username, and create a password.
 
-# Pre Season
+# The Team Ronin Cycle
+
+## Pre Season
 * Training
-* Setup Repository
-* First Choice
+* Setup Next Repository
+* Sign up
 
-# The System Engineering Process
-[System Engineering Process](https://github.com/FrcTeam4919/GettingStarted/wiki/System-Engineering-Process)
+## Season
+* Kickoff - [System Engineering Process](https://github.com/FrcTeam4919/GettingStarted/wiki/System-Engineering-Process)
+* Build
+* Submit for Awards
+* Compete
 
+## Post Season
+* Reflect - Lessons Learned
+* Fund Raise
+
+## Goto Pre Season
 
 # Build Teams
 ## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
