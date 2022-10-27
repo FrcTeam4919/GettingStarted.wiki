@@ -22,10 +22,10 @@ Importantly when getting started with Team Ronin is getting a GitHub account to 
 ## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
 Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements.
 
-## The Software Team
+## [The Software Team](https://github.com/FrcTeam4919/GettingStarted/wiki/5.-Software-Team-Processes)
 Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. Using GitHub enables multiple developers to contribute, ensures the latest version of our code is available to our team, and meets the FIRST spirit of sharing with other teams. Create the repository for the current year Robot's code and design. Update software on development computers, driver stations, and control components: RoboRio, Radio, PCM, etc.
 
-## The Controls Team
+## [The Controls Team](https://github.com/FrcTeam4919/GettingStarted/wiki/4.-Controls-Team-Process)
 The controls team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with the hardware overview: The FRC control system hardware overview at https://docs.wpilib.org/en/stable/docs/controls-overviews/control-system-hardware.html. 
 
 At the start of the build season, the first task for the electrical team is to wire the system together following this guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/how-to-wire-a-robot.html.
@@ -35,9 +35,9 @@ At the start of the build season, the first task for the electrical team is to w
 * http://www.firstinspires.org/resource-library/frc/safety-manual
 * Machine Shop Safety PDF Library from Harvard: https://www.ehs.harvard.edu/programs/machine-shop-safety
 
-# The Drive Team
+# [The Drive Team](https://github.com/FrcTeam4919/GettingStarted/wiki/6.-Drive-Team-Processes)
 Those desiring to be drivers should be familiar with the drive station software: https://docs.wpilib.org/en/stable/docs/software/driverstation/index.html. A good place to start is with the Driver Station software https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station.html.
 
-# The Scouting Team
+# [The Scouting Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Scouting-Team-Processes)
 
 
