@@ -25,8 +25,7 @@ Importantly when getting started with Team Ronin is getting a GitHub account to 
 ## Post Season
 * Reflect - Lessons Learned
 * Fund Raise
-
-## Goto Pre Season
+* Continue to Pre Season activities
 
 # Build Teams
 ## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
