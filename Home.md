@@ -36,7 +36,7 @@ Safety is important to Team Ronin. The Pre Season starts with learning how to us
 This Github documents Team Ronin's robot though the years; important stuff is here: [Resources](https://github.com/FrcTeam4919/Resources/wiki)
 
 ### Current Projects
-Building Drive trains: https://github.com/FrcTeam4919/Resources/wiki
+Building Drivetrains: https://github.com/FrcTeam4919/Resources/wiki
 
 ## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
 Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements.
