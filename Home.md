@@ -15,7 +15,7 @@ Importantly when getting started with Team Ronin is getting a GitHub account to 
 * Sign up
 
 ## Season
-* Kickoff - [System Engineering Process](https://github.com/FrcTeam4919/GettingStarted/wiki/System-Engineering-Process)
+* Kickoff - [System Engineering Process](https://github.com/FrcTeam4919/GettingStarted/wiki/2.-System-Engineering-Process)
 * Build
 * Submit for Awards
 * Compete
