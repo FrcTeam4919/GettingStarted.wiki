@@ -34,6 +34,5 @@
     * Bring your laptop charger to the field. Power is provided for you in each player station.
     * Fasten your laptop with hook-and-loop tape to the player station shelf. 
     * Ensure joysticks and controllers are assigned to the correct USB ports.
-[ Previous](https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station.html)Next
 # Things to do if not Busy:
 * 	universal connectors on xtra motors
