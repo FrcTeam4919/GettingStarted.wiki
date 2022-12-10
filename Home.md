@@ -40,6 +40,7 @@ Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s co
 
 ## [The Controls Team](https://github.com/FrcTeam4919/GettingStarted/wiki/4.-Controls-Team-Process)
 The controls team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with FRC's control system hardware overview at https://docs.wpilib.org/en/stable/docs/controls-overviews/control-system-hardware.html. At the start of the build season, the first task for the controls team is to wire the system together following this guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/how-to-wire-a-robot.html.
+
 ## [Business Team](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
 
 # Competition Teams
