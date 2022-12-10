@@ -6,7 +6,7 @@ This introduces you to how Team Ronin to builds a competition robot. During the 
 FIRST has an excellent technical resources at http://docs.wpilib.org. **All** team members should bookmark this page. It is FIRST’s manual on how to design, build, wire, program, and drive the robot. You will find out about the software, controllers, motors, and sensors we use to make the robot effectively compete. This document though, is specific to Team Ronin.
 
 ## The GitHub Repository
-When getting started with Team Ronin getting a GitHub account is important to contribute to the team. We use GitHub to document the design, build and code of the robot each year. Sign up at https://github.com/signup, you will need to enter your e-mail address, create a username, and create a password.
+When joining Team Ronin, getting a GitHub account is important to contribute to the team. We use GitHub to document the design, build, and code of the robot each year. Sign up at https://github.com/signup, you will need to enter your e-mail address, create a username, and create a password.
 
 # The Team Ronin Cycle
 
