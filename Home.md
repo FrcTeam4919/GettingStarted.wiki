@@ -37,21 +37,23 @@ Safety is important to Team Ronin. The Pre Season starts with learning how to us
 Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements. Team Ronin's robot building resources though the years; important stuff is here: https://github.com/FrcTeam4919/Resources/wiki
 
 ## [The Software Team](https://github.com/FrcTeam4919/GettingStarted/wiki/5.-Software-Team-Processes)
-Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. Using GitHub enables multiple developers to contribute, ensures the latest version of our code is available to our team, and meets the FIRST spirit of sharing with other teams.
+Develop the robot code and mange the repository (https://github.com/FrcTeam4919). Starts the season installing the new development environment: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/
 
 ## [The Controls Team](https://github.com/FrcTeam4919/GettingStarted/wiki/4.-Controls-Team-Process)
-The controls team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with FRC's control system hardware overview at https://docs.wpilib.org/en/stable/docs/controls-overviews/control-system-hardware.html. At the start of the build season, the first task for the controls team is to wire the system together following this guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/how-to-wire-a-robot.html.
+Assembles and wires the roboRIO, motors, sensors, and other electrical and pneumatic components per the guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/how-to-wire-a-robot.html.
 
 ## [Business Team](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
+Manages budget, fundraising and expenses, and for competition prepares Bill of Materials (BOM), awards submissions, and gifts and handouts.
 
 # Competition Teams
 ## [The Drive Team](https://github.com/FrcTeam4919/GettingStarted/wiki/6.-Drive-Team-Processes)
 Responsible for team performance for a specific MATCH at an FRC competition.
 
 ## [Pit Team](https://github.com/FrcTeam4919/GettingStarted/wiki/8.-Pit-Team-Processes)
+Keep the robot in top operating condition at competition.
 
 ## [The Scouting Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Scouting-Team-Processes)
 Track other teams’ strengths and weaknesses for choosing complementary alliance partners in the final rounds.
 
 ## [Presentation Team](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
-
+Represents Team Ronin at at the competition
