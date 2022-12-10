@@ -1,15 +1,15 @@
 # Before Competition
 * Run through Robot Inspection Checklist
 * [Driver Station](https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station-best-practices.html#prior-to-departing-for-the-competition) 
- * Add retention/strain relief to joystick/gamepad controllers.
- * Driver account must be a member in Administrator group.
- * Remove login passwords. 
- * The only software on driver station is what's needed for driving.
- * Install all Windows updates a week before the competition.
- * Change “Active Hours” for Windows Updates to prevent updates from installing during competition hours. 
- * Turn off _Put the computer to sleep_ in power plan for both battery and powered operation.
- * Turn off USB Selective Suspend
- * Bring good USB and Ethernet cables for roboRIO connection.
+  * Add retention/strain relief to joystick/gamepad controllers.
+  * Driver account must be a member in Administrator group.
+  * Remove login passwords. 
+  * The only software on driver station is what's needed for driving.
+  * Install all Windows updates a week before the competition.
+  * Change “Active Hours” for Windows Updates to prevent updates from installing during competition hours. 
+  * Turn off _Put the computer to sleep_ in power plan for both battery and powered operation.
+  * Turn off USB Selective Suspend
+  * Bring good USB and Ethernet cables for roboRIO connection.
 
 # Friday Morning:
 * Configure radio
