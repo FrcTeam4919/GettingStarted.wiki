@@ -40,16 +40,16 @@ Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s co
 
 ## [The Controls Team](https://github.com/FrcTeam4919/GettingStarted/wiki/4.-Controls-Team-Process)
 The controls team will be assembling the roboRIO, the motors, the sensors, the battery, and other electrical components. A good place to start is with FRC's control system hardware overview at https://docs.wpilib.org/en/stable/docs/controls-overviews/control-system-hardware.html. At the start of the build season, the first task for the controls team is to wire the system together following this guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/how-to-wire-a-robot.html.
-
 ## [Business Team](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
 
 # Competition Teams
 ## [The Drive Team](https://github.com/FrcTeam4919/GettingStarted/wiki/6.-Drive-Team-Processes)
-Those desiring to be drivers should be familiar with the Driver Station software https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station.html.
+Responsible for team performance for a specific MATCHn an FRC competition.
 
 ## [Pit Team](https://github.com/FrcTeam4919/GettingStarted/wiki/8.-Pit-Team-Processes)
 
 ## [The Scouting Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Scouting-Team-Processes)
+Track other teams’ strengths and weaknesses. This is especially useful for knowing opponent capabilities and choosing complementary alliance partners when your team makes it into the final rounds
 
 ## [Presentation Team](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
 
