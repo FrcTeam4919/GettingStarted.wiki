@@ -35,4 +35,5 @@
     * Fasten your laptop with hook-and-loop tape to the player station shelf. 
     * Ensure joysticks and controllers are assigned to the correct USB ports.
 # Things to do if not Busy:
-* 	universal connectors on xtra motors
+* universal connectors on xtra motors
+* check charge state of next batteries.
