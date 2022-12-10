@@ -50,7 +50,7 @@ Responsible for team performance for a specific MATCH at an FRC competition.
 ## [Pit Team](https://github.com/FrcTeam4919/GettingStarted/wiki/8.-Pit-Team-Processes)
 
 ## [The Scouting Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Scouting-Team-Processes)
-Track other teams’ strengths and weaknesses. This is especially useful for knowing opponent capabilities and choosing complementary alliance partners when your team makes it into the final rounds
+Track other teams’ strengths and weaknesses for choosing complementary alliance partners in the final rounds.
 
 ## [Presentation Team](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
 
