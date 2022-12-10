@@ -30,13 +30,10 @@ When getting started with Team Ronin getting a GitHub account is important to co
 ## Build Safety
 Safety is important to Team Ronin. The Pre Season starts with learning how to use our tools safely to build a robot.
 * http://www.firstinspires.org/resource-library/frc/safety-manual
-* Machine Shop Safety PDF Library from Harvard: https://www.ehs.harvard.edu/programs/machine-shop-safety
+* Machine Shop Safety: https://www.ehs.harvard.edu/programs/machine-shop-safety
 
 ## Resources
 This Github documents Team Ronin's robot though the years; important stuff is here: [Resources](https://github.com/FrcTeam4919/Resources/wiki)
-
-### Current Projects
-Building Drivetrains: https://github.com/FrcTeam4919/Frankenbot2022/wiki
 
 ## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
 Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements.
