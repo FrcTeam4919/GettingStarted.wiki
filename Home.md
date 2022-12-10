@@ -1,8 +1,8 @@
 # Welcome to Team Ronin, FRC Team 4919
 
-This page introduces you to the teams and process used by Team Ronin to build a competition robot. During the build season, Team Ronin organizes into mechanical, control, and software build teams. There is also a drive team and a business team. You may be a member of more than one of these teams and you may work on projects that may be typically associated with another build team.
+This page introduces you to how Team Ronin to builds a competition robot. During the build season, Team Ronin organizes into mechanical, control, and software build teams. There are also drive, scouting, pit, presentation, and business teams. You may be a member of more than one of these teams and you may work on projects that may be typically associated with another build team.
 
-FIRST has an excellent resources at http://docs.wpilib.org. **All** team members should bookmark this page. It is FIRST’s manual on how to design, build, wire, program, and drive the robot. You will find out about the software, controllers, motors, and sensors we use to make the robot effectively compete. Robot drivers will also find information on the driver station software. This page though is specific to what Team Ronin and each build teams do.
+FIRST has an excellent technical resources at http://docs.wpilib.org. **All** team members should bookmark this page. It is FIRST’s manual on how to design, build, wire, program, and drive the robot. You will find out about the software, controllers, motors, and sensors we use to make the robot effectively compete. This page though is specific to what Team Ronin and each build teams do.
 
 ## The GitHub Repository
 When getting started with Team Ronin getting a GitHub account is important to contribute to the team. We use GitHub to document the design, build and code of the robot each year. Sign up at https://github.com/signup, you will need to enter your e-mail address, create a username, and create a password.
