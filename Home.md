@@ -1,3 +1,4 @@
+![](https://github.com/FrcTeam4919/GettingStarted/blob/master/TeamRonin.png)
 # Welcome to Team Ronin, FRC Team 4919
 
 This page introduces you to how Team Ronin to builds a competition robot. During the build season, Team Ronin organizes into mechanical, control, and software build teams. There are also drive, scouting, pit, presentation, and business teams. You may be a member of more than one of these teams and you may work on projects that may be typically associated with another build team.
