@@ -32,11 +32,8 @@ Safety is important to Team Ronin. The Pre Season starts with learning how to us
 * http://www.firstinspires.org/resource-library/frc/safety-manual
 * Machine Shop Safety: https://www.ehs.harvard.edu/programs/machine-shop-safety
 
-## Resources
-This Github documents Team Ronin's robot though the years; important stuff is here: [Resources](https://github.com/FrcTeam4919/Resources/wiki)
-
 ## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
-Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements.
+Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements. Team Ronin's robot building resources though the years; important stuff is here: [Resources](https://github.com/FrcTeam4919/Resources/wiki)
 
 ## [The Software Team](https://github.com/FrcTeam4919/GettingStarted/wiki/5.-Software-Team-Processes)
 Team 4919 uses Github (https://github.com/FrcTeam4919) to manage the team’s code. Using GitHub enables multiple developers to contribute, ensures the latest version of our code is available to our team, and meets the FIRST spirit of sharing with other teams.
