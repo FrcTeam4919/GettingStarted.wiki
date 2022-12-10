@@ -53,6 +53,8 @@ The controls team will be assembling the roboRIO, the motors, the sensors, the b
 ## [The Drive Team](https://github.com/FrcTeam4919/GettingStarted/wiki/6.-Drive-Team-Processes)
 Those desiring to be drivers should be familiar with the Driver Station software https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station.html.
 
+## [Pit Team](https://github.com/FrcTeam4919/GettingStarted/wiki/8.-Pit-Team-Processes)
+
 ## [The Scouting Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Scouting-Team-Processes)
 
 ## [Presentation Team](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
