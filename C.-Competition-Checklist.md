@@ -1,4 +1,5 @@
 # Before Competition
+* prepare for inspection
   * [Driver Station](https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station-best-practices.html#prior-to-departing-for-the-competition) 
     * Install all Windows updates a week before the competition.
     * Change “Active Hours” for Windows Updates to prevent updates from installing during competition hours. 
