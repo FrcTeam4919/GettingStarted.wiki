@@ -1,7 +1,7 @@
 ![](https://github.com/FrcTeam4919/GettingStarted/blob/master/TeamRonin.png)
 # Welcome to Team Ronin, FRC Team 4919
 
-This introduces you to how Team Ronin to builds a competition robot. During the build season, Team Ronin organizes into mechanical, control, and software build teams. There are also drive, scouting, pit, presentation, and business teams. You may be a member of more than one of these teams and you may work on projects that may be typically associated with another build team.
+This introduces you to how Team Ronin builds a competition robot. During the build season, Team Ronin organizes into mechanical, control, and software build teams. There are also drive, scouting, pit, presentation, and business teams. You may be a member of more than one of these teams and you may work on projects that may be typically associated with another build team.
 
 FIRST has an excellent technical resources at http://docs.wpilib.org. **All** team members should bookmark this page. It is FIRST’s manual on how to design, build, wire, program, and drive the robot. You will find out about the software, controllers, motors, and sensors we use to make the robot effectively compete. This document though, is specific to Team Ronin.
 
