@@ -10,21 +10,12 @@ When joining Team Ronin, getting a GitHub account is important to contribute to 
 
 # The Team Ronin Cycle
 
-## Pre Season
-* Training
-* Setup Next Repository
-* Sign up
-
-## Season
-* Kickoff - [System Engineering Process](https://github.com/FrcTeam4919/GettingStarted/wiki/2.-System-Engineering-Process)
-* Build
-* Submit for Awards
-* Compete
-
-## Post Season
-* Reflect - Lessons Learned
-* Fund Raise
-* Continue to Pre Season activities
+| Pre Season | Season | Post Season
+| --------- | --------- | --------- |
+| Training. | Kickoff - [System Engineering Process](https://github.com/FrcTeam4919/GettingStarted/wiki/2.-System-Engineering-Process) | Reflect - Lessons Learned |
+| Setup Next Repository  | Build Robot | Fund Raise |
+| Sign up | Submit for Awards | Continue to Pre Season activities |
+|   | Compete |  |
 
 # Build Teams
 
