@@ -2,38 +2,44 @@
 * Wires on robot and batteries have bolts and nuts tightened and re-wrapped.
 * Run through Robot Inspection Checklist
 * [Driver Station](https://docs.wpilib.org/en/stable/docs/software/driverstation/driver-station-best-practices.html#prior-to-departing-for-the-competition) 
-  * Joystick/gamepad controllers secured to board with strain relief
-  * Driver account is a member in Administrator group
-  * Login passwords removed
-  * The only software on driver station is what's needed for driving
-  * All Windows updates installed (do this a week before the competition)
-  * “Active Hours” for Windows Updates changed to prevent updates from installing during competition hours 
-  * _Put the computer to sleep_ turned off in power plan for both battery and powered operation.
-  * USB Selective Suspend turned off
-  * Known good USB and Ethernet cables packed (for roboRIO connection/programming)
+  * Secure Joystick/gamepad controllers to board with strain relief
+  * Secure the driver station laptop to the board with velcro and strain relief.
+  * Make _Driver_ account a member in Administrator group
+  * Remove Login passwords
+  * Ensure only software on driver station is what's needed for driving
+  * Install All Windows updates (do this a week before the competition)
+  * Change “Active Hours” for Windows Updates to prevent updates from installing during competition hours 
+  * Turn off _Put the computer to sleep_ in power plan for both battery and powered operation.
+  * Turn off USB Selective Suspend
+  * Pack known good USB and Ethernet cables (for roboRIO connection/programming)
 
 # First Morning of Competition:
 * Configure radio
 * Get robot inspected
 * Create table of batteries to use for matches
-* Check wires on robot and batteries
+* Check wire connections on robot including all competition batteries
 * Driver Station:
     * Turn off Windows firewall.
     * Turn off the Wi-Fi adapter.
 
 # Between Matches:
-* Change and charge battery, check charge state of next batteries.
+* Change and charge battery, check charge state of next matches batteries.
 * Prepare and change bumpers
-* Driver station plugged in
+* Driver station plugged in and charging
 * Set/Reset Air pressure/release valve
-* PWM, CAN, Power cords/plug everything in
+* PWM, CAN, Power connections- check everything plugged in
 * Driver station USB connections: joystick and button board
 * Modify software and program roboRIO as needed
+
+# Preparing to queue
+* Correct color bumpers installed
+* Fresh battery installed
+* Robot pneumatics pressurized
+* Game mechanisms set for starting position
 * Driver Station:
-  * Laptop on & logged in prior to end of match before yours.
+  * Laptop on & driver logged in
   * Close programs that aren’t needed during the match
-  * Bring laptop charger to the field. 
-  * Secure the driver station laptop with velcro to the player station shelf.
+  * Laptop charger brought to the field. 
   * Joysticks and controllers assigned to the correct USB ports?
 
 # Things to do if not busy:
