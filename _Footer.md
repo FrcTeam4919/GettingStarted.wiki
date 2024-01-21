@@ -1,0 +1,2 @@
+At the competition, the scouting team tracks other teams’ strengths and weaknesses. This is especially useful for knowing opponent capabilities and choosing complementary alliance partners when your team makes it into the final rounds. To help with this they may develop/create a table/worksheet that will help tracking.
+![image](https://github.com/FrcTeam4919/GettingStarted/assets/99619520/fc9378bf-12db-47db-9276-056b97d5b473)
