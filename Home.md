@@ -24,7 +24,7 @@ Safety is important to Team Ronin. The Pre Season starts with learning how to us
 * http://www.firstinspires.org/resource-library/frc/safety-manual
 * Machine Shop Safety: https://www.ehs.harvard.edu/programs/machine-shop-safety
 
-## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Build-(Mechanical)-Team-Processes)
+## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/2.-Build-(Mechanical)-Team-Processes)
 Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements. Team Ronin's robot building resources though the years; important stuff is here: https://github.com/FrcTeam4919/Resources/wiki
 
 ## [The Software Team](https://github.com/FrcTeam4919/GettingStarted/wiki/5.-Software-Team-Processes)
