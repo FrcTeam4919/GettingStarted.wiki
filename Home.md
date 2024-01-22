@@ -37,7 +37,7 @@ Assembles and wires the roboRIO, motors, sensors, and other electrical and pneum
 Manages budget, fundraising and expenses, and for competition prepares Bill of Materials (BOM), awards submissions, and gifts and handouts.
 
 # Competition Teams
-## [The Drive Team](https://github.com/FrcTeam4919/GettingStarted/wiki/6.-Drive-Team-Processes)
+## [The Drive Team](https://github.com/FrcTeam4919/GettingStarted/wiki/5.-Drive-Team-Processes)
 Responsible for team performance for a specific MATCH at an FRC competition.
 
 ## [Pit Team](https://github.com/FrcTeam4919/GettingStarted/wiki/8.-Pit-Team-Processes)
