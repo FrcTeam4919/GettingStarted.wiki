@@ -27,7 +27,7 @@ Safety is important to Team Ronin. The Pre Season starts with learning how to us
 ## [The Mechanical Team](https://github.com/FrcTeam4919/GettingStarted/wiki/2.-Build-(Mechanical)-Team-Processes)
 Create scale robot drawings, game element drawings. Build the drive base, assemble the drivetrain and game elements. Team Ronin's robot building resources though the years; important stuff is here: https://github.com/FrcTeam4919/Resources/wiki
 
-## [The Software Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Controls-Team-Process)
+## [The Software Team](https://github.com/FrcTeam4919/GettingStarted/wiki/4.-Software-Team-Processes)
 Develop the robot code and mange the repository (https://github.com/FrcTeam4919). Starts the season installing the new development environment: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/
 
 ## [The Controls Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Controls-Team-Process)
