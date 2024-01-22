@@ -40,7 +40,7 @@ Manages budget, fundraising and expenses, and for competition prepares Bill of M
 ## [The Drive Team](https://github.com/FrcTeam4919/GettingStarted/wiki/5.-Drive-Team-Processes)
 Responsible for team performance for a specific MATCH at an FRC competition.
 
-## [Pit Team](https://github.com/FrcTeam4919/GettingStarted/wiki/8.-Pit-Team-Processes)
+## [Pit Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Pit-Team-Processes)
 Keeps the robot in top operating condition at competition.
 
 ## [The Scouting Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Scouting-Team-Processes)
