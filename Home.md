@@ -30,7 +30,7 @@ Create scale robot drawings, game element drawings. Build the drive base, assemb
 ## [The Software Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Controls-Team-Process)
 Develop the robot code and mange the repository (https://github.com/FrcTeam4919). Starts the season installing the new development environment: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/
 
-## [The Controls Team](https://github.com/FrcTeam4919/GettingStarted/wiki/4.-Controls-Team-Process)
+## [The Controls Team](https://github.com/FrcTeam4919/GettingStarted/wiki/3.-Controls-Team-Process)
 Assembles and wires the roboRIO, motors, sensors, and other electrical and pneumatic components per the guide: https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/how-to-wire-a-robot.html.
 
 ## [Business Team](https://github.com/FrcTeam4919/GettingStarted/wiki/9.-Business-and-Presentation-Team-Processes)
