@@ -43,7 +43,7 @@ Responsible for team performance for a specific MATCH at an FRC competition.
 ## [Pit Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Pit-Team-Processes)
 Keeps the robot in top operating condition at competition.
 
-## [The Scouting Team](https://github.com/FrcTeam4919/GettingStarted/wiki/7.-Scouting-Team-Processes)
+## [The Scouting Team](https://github.com/FrcTeam4919/GettingStarted/wiki/6.-Scouting-Team-Processes)
 Track other teams’ strengths and weaknesses for choosing complementary alliance partners in the final rounds.
 
 ## [Presentation Team](https://github.com/FrcTeam4919/GettingStarted/wiki/8.-Business-and-Presentation-Team-Processes)
